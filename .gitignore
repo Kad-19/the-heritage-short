@@ -1,0 +1,16 @@
+# secrets
+.env
+*.env.local
+kaggle.json
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# intermediate render files (rebuilt cheaply from cached model outputs)
+outputs/segments/
+outputs/tmp/
+outputs/kaggle/work/
+outputs-offline/

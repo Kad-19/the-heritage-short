@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "title": "The Third Cup",
+  "title_am": "ሦስተኛው ሲኒ",
+  "language": "am-ET",
+  "logline": "A young woman far from home remembers how her grandmother's morning coffee called the whole village together, and brews it herself in a city where nobody knocks.",
+  "audience": "Young Ethiopians in the diaspora (18-35) and their friends, watching on a phone in a TikTok, Reels or WhatsApp feed.",
+  "style_block": "warm hand-painted gouache illustration, visible brush texture, soft film grain, golden morning light, earthy palette of ochre, umber, sage green and cream, gentle nostalgic mood, subject centred in frame, no text, no letters, no watermark",
+  "negative_style": "photorealistic, text, letters, logo, extra fingers, distorted face",
+  "characters": [
+    {
+      "id": "grandmother",
+      "description": "an elderly Ethiopian woman in her late seventies from rural Wollo, warm deep-brown skin, kind deep-set eyes, fine wrinkles, grey hair under a white cotton headscarf, wearing a white netela shawl with a thin woven border in green and gold over a long white cotton dress, small and slender",
+      "real_person": false,
+      "seed": 7701
+    },
+    {
+      "id": "grandchild",
+      "description": "a young Ethiopian woman in her mid-twenties, warm brown skin, short natural black hair, small gold stud earrings, wearing a mustard-yellow knit sweater, thoughtful gentle expression",
+      "real_person": false,
+      "seed": 7702
+    }
+  ],
+  "models": {
+    "text": {"models": ["gemini-3.8-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash"]},
+    "tts": {
+      "models": ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"],
+      "voice": "Sulafat",
+      "style": "Read this Amharic line in a warm, slow, gentle voice, like a young woman quietly remembering her grandmother"
+    },
+    "image": {
+      "models": ["@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"],
+      "steps": 4,
+      "size": 1024
+    },
+    "video": {"model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers", "resolution": "480p", "frames": 81, "steps": 30}
+  },
+  "music": {
+    "provider": "auto",
+    "caption": "instrumental, gentle Ethiopian tizita-inspired ambient score, solo plucked krar lyre, soft bowed masinko string, warm low pad, sparse and intimate, nostalgic, slow, no vocals",
+    "bpm": 72,
+    "key": "C major",
+    "seed": 4242,
+    "chosen_candidate": null,
+    "music_gain_db": -8,
+    "cues": [
+      {"at_shot": "s01", "intent": "a lone krar pluck in the dark before dawn: quiet, patient"},
+      {"at_shot": "s04", "intent": "warmth enters as the neighbours arrive: a soft pad underneath"},
+      {"at_shot": "s08", "intent": "thin out to almost nothing: distance and loneliness"},
+      {"at_shot": "s09", "intent": "the opening theme returns as she lights the fire"},
+      {"at_shot": "s11", "intent": "resolve gently on the home note and fade under the end card"}
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "Before dawn, the fire is lit",
+      "reason": "Establishing shot: tells the viewer where and when we are (a village in Wollo before sunrise) and starts the morning ritual that the whole film repeats.",
+      "shot_size": "extreme_wide",
+      "characters": [],
+      "image_prompt": "a small round thatched tukul house in the green highlands of Wollo, Ethiopia, before sunrise, deep blue sky turning pink at the horizon, a thin line of wood smoke rising from the roof, eucalyptus trees, mist in the valley",
+      "motion_prompt": "smoke rises slowly from the roof, mist drifts across the valley, camera slowly pushes in",
+      "camera": "push_in",
+      "seed": 1001,
+      "min_duration_s": 6,
+      "narration": {
+        "text": "በየማለዳው፣ ፀሐይ ሳትወጣ፣ አያቴ እሳት ታቀጣጥል ነበር።",
+        "subtitle_en": "Every morning, before the sun rose, my grandmother lit the fire."
+      }
+    },
+    {
+      "id": "s02",
+      "beat": "Washing the green beans",
+      "reason": "Insert on her hands: introduces the grandmother through her care and patience before we see her face, and shows the first step of the ceremony.",
+      "shot_size": "insert",
+      "characters": ["grandmother"],
+      "image_prompt": "close-up of the grandmother's wrinkled hands washing raw green coffee beans in a small clay bowl of water, sitting on a low stool inside a dim tukul, firelight on her hands and the edge of her white netela",
+      "motion_prompt": "her hands gently turn the beans in the water, ripples spread, firelight flickers, camera static",
+      "camera": "static",
+      "seed": 1002,
+      "min_duration_s": 6,
+      "narration": {
+        "text": "አረንጓዴውን ቡና ቀስ ብላ ታጥብ ነበር፤ አንድ በአንድ የምትቆጥረው ይመስል።",
+        "subtitle_en": "She washed the green beans slowly, as if counting them one by one."
+      }
+    },
+    {
+      "id": "s03",
+      "beat": "The roast and the smell",
+      "reason": "The smell is the hero of the story: this close shot of smoke curling up from the black, shining beans makes the invisible invitation visible.",
+      "shot_size": "close",
+      "characters": ["grandmother"],
+      "image_prompt": "coffee beans roasting dark and glossy in a flat iron pan over glowing charcoal, fragrant smoke curling upward, the grandmother's hand stirring with a small metal rod, warm orange glow",
+      "motion_prompt": "smoke curls upward and drifts out of frame, the beans are stirred, camera slowly tilts up following the smoke",
+      "camera": "tilt_up",
+      "seed": 1003,
+      "min_duration_s": 6,
+      "narration": {
+        "text": "ቡናው ጠቁሮ ሲያብረቀርቅ፣ መዓዛው ከእሷ ቀድሞ ከቤት ይወጣ ነበር።",
+        "subtitle_en": "When the beans turned black and shone, the smell left the house before she did."
+      }
+    },
+    {
+      "id": "s04",
+      "beat": "Neighbours come uncalled",
+      "reason": "Wide shot of the community: shows what the smell does (it gathers people) and sets up the contrast with the lonely city later.",
+      "shot_size": "wide",
+      "characters": [],
+      "image_prompt": "three village neighbours wrapped in white shawls walking up a narrow dirt path toward a thatched tukul at sunrise, one carrying a small child, long morning shadows, smoke drifting from the house",
+      "motion_prompt": "the neighbours walk slowly up the path toward the house, camera pans gently right with them",
+      "camera": "pan_right",
+      "seed": 1004,
+      "min_duration_s": 6,
+      "narration": {
+        "text": "ያ መዓዛ ጥሪዋ ነበር። ጎረቤቶች ሳይጠሩ ይመጡ ነበር።",
+        "subtitle_en": "That smell was her invitation. The neighbours came without being called."
+      }
+    },
+    {
+      "id": "s05",
+      "beat": "Abol: the first cup",
+      "reason": "Names the first of the three rounds; the pour from the jebena is the most recognisable image of the ceremony for an Ethiopian viewer.",
+      "shot_size": "close",
+      "characters": ["grandmother"],
+      "image_prompt": "a black clay jebena coffee pot pouring a thin stream of dark coffee into small white handleless sini cups on a wooden tray, fresh green grass scattered on the floor, frankincense smoke from a small clay burner, the grandmother's hand holding the jebena",
+      "motion_prompt": "coffee pours in a thin stream into the cup, incense smoke drifts, camera static",
+      "camera": "static",
+      "seed": 1005,
+      "min_duration_s": 5.5,
+      "narration": {
+        "text": "የመጀመሪያው ሲኒ፣ አቦል፣ ለወሬ ነበር።",
+        "subtitle_en": "The first cup, abol, was for talking."
+      }
+    },
+    {
+      "id": "s06",
+      "beat": "Tona: the second cup",
+      "reason": "Medium shot of the grandmother among neighbours: we finally see her face and her role, the one who listens.",
+      "shot_size": "medium",
+      "characters": ["grandmother"],
+      "image_prompt": "inside a warm tukul, the grandmother sitting on a low stool behind the coffee tray, smiling softly and listening while two neighbour women laugh, morning light through the doorway, small cups in their hands",
+      "motion_prompt": "the women laugh gently, the grandmother nods, camera slowly pushes in toward her",
+      "camera": "push_in",
+      "seed": 1006,
+      "min_duration_s": 5.5,
+      "narration": {
+        "text": "ሁለተኛው፣ ቶና፣ ለማዳመጥ ነበር።",
+        "subtitle_en": "The second, tona, was for listening."
+      }
+    },
+    {
+      "id": "s07",
+      "beat": "Bereka: the blessing",
+      "reason": "Close-up for feeling: the third cup is the emotional centre of the film, so we hold on her face as she blesses the room.",
+      "shot_size": "medium_close",
+      "characters": ["grandmother"],
+      "image_prompt": "portrait of the grandmother holding a small white coffee cup near her chest, eyes half closed in a quiet blessing, golden sunrise light on her face, soft smoke in the background",
+      "motion_prompt": "she closes her eyes slowly and smiles, smoke drifts behind her, camera very slowly pushes in",
+      "camera": "push_in",
+      "seed": 1007,
+      "min_duration_s": 7,
+      "narration": {
+        "text": "ሦስተኛው፣ በረካ፣ ምርቃት ነበር። ማንም ከበረካ በፊት አይሄድም ነበር።",
+        "subtitle_en": "The third, bereka, was the blessing. Nobody left before the third cup."
+      }
+    },
+    {
+      "id": "s08",
+      "beat": "A city where nobody knocks",
+      "reason": "The turn of the story: a cold, blue, lonely frame that answers the warm village shots and puts the diaspora viewer inside the film.",
+      "shot_size": "wide",
+      "characters": ["grandchild"],
+      "image_prompt": "the grandchild sitting alone by a rainy window in a small apartment in a cold northern city at dusk, looking at her phone, blue evening light, city lights blurred through the rain, a closed door behind her",
+      "motion_prompt": "rain runs down the window, city lights blink, camera slowly pulls out",
+      "camera": "pull_out",
+      "seed": 1008,
+      "min_duration_s": 6.5,
+      "narration": {
+        "text": "አሁን የምኖረው ሩቅ ነው፤ ማንም በር በማያንኳኳበት ከተማ።",
+        "subtitle_en": "Now I live far away, in a city where nobody knocks."
+      }
+    },
+    {
+      "id": "s09",
+      "beat": "She lights the fire herself",
+      "reason": "The decision: she repeats her grandmother's ritual from shot 1 to 3; the matching action ties the two halves of the film together.",
+      "shot_size": "medium",
+      "characters": ["grandchild"],
+      "image_prompt": "the grandchild roasting coffee beans in a small pan on a gas stove in a narrow apartment kitchen early in the morning, fragrant smoke rising, warm light returning to the room, a black clay jebena on the counter",
+      "motion_prompt": "smoke rises from the pan, she gently shakes the pan, camera slowly pushes in",
+      "camera": "push_in",
+      "seed": 1009,
+      "min_duration_s": 6,
+      "narration": {
+        "text": "አንድ ማለዳ ግን ቡናውን አጠብኩ፤ እሳቱንም አቀጣጠልኩ።",
+        "subtitle_en": "But one morning, I washed the beans, and I lit the fire."
+      }
+    },
+    {
+      "id": "s10",
+      "beat": "Someone knocks",
+      "reason": "The payoff: the smell does in the city what it did in the village; a stranger at the door shows the ritual still works far from home.",
+      "shot_size": "medium",
+      "characters": ["grandchild"],
+      "image_prompt": "an apartment door opened onto a building hallway, a smiling older neighbour standing in the doorway, the grandchild holding a black clay jebena and inviting him in, wisps of coffee smoke drifting into the hallway, warm light from inside",
+      "motion_prompt": "the door swings open, the neighbour smiles, smoke drifts into the hallway, camera pans gently left",
+      "camera": "pan_left",
+      "seed": 1010,
+      "min_duration_s": 6,
+      "narration": {
+        "text": "መዓዛው ወደ ኮሪደሩ ወጣ። ከዚያም አንድ ሰው በሩን አንኳኳ።",
+        "subtitle_en": "The smell went out into the hallway. And then someone knocked."
+      }
+    },
+    {
+      "id": "s11",
+      "beat": "The third cup, for her",
+      "reason": "Closing image and motif: three cups, one set before an empty chair for the grandmother, so the blessing carries her into the present.",
+      "shot_size": "close",
+      "characters": [],
+      "image_prompt": "three small white handleless coffee cups on a small wooden tray on an apartment table, steam rising, one cup set apart in front of an empty wooden chair, soft morning light through a window, a few blades of green grass on the tray",
+      "motion_prompt": "steam rises slowly from the cups, light warms, camera static",
+      "camera": "static",
+      "seed": 1011,
+      "min_duration_s": 7,
+      "narration": {
+        "text": "አያቴ ሆይ፣ ሦስተኛውን ሲኒ ቀዳሁ።",
+        "subtitle_en": "Grandmother, I poured the third cup."
+      }
+    }
+  ],
+  "end_card": {
+    "lines": [
+      "ሦስተኛው ሲኒ  ·  The Third Cup",
+      "Made with AI",
+      "Voice: Gemini TTS  ·  Pictures: FLUX  ·  Score: generated in code",
+      "The characters are fictional."
+    ],
+    "duration_s": 3.5,
+    "background_shot": "s11"
+  }
+}
