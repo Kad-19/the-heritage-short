@@ -1,0 +1,9 @@
+{
+  "back_translation": "In a funeral service organization... transporting corpses by car.",
+  "meaning_match": "close",
+  "issues": "The word \"driving\" in the subtitle is a bit odd; \"transporting\" or \"carrying\" is more accurate to the Amharic \"ማጓጓዝ\".",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "\"At a funeral home... driving the dead.\"",
+  "text": "«የቀብር አስፈጻሚ ድርጅት ውስጥ… ሬሳ በመኪና ማጓጓዝ።»",
+  "est_seconds_at_2_3_wps": 3.0
+}

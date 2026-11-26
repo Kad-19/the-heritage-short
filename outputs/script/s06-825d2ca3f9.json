@@ -1,0 +1,9 @@
+{
+  "back_translation": "Just then, in an instant, the taxi was as if it had never been. The driver, whose shoulder was touched, started screaming in shock.",
+  "meaning_match": "different",
+  "issues": "The Amharic text means the taxi vanished ('እንደልነበረች ሆነች' - became as if it wasn't there) and the driver's shoulder was touched, whereas the subtitle says the taxi 'went to pieces' and omits the shoulder touch entirely.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "In that instant, the taxi went to pieces. The driver started screaming in terror.",
+  "text": "ይሄኔ በቅጽበት ውስጥ ታክሲዋ እንዳልነበረች ሆነች። ትከሻውን የተነካው ሹፌር በድንጋጤ መጮህ ጀመረ።",
+  "est_seconds_at_2_3_wps": 6.1
+}

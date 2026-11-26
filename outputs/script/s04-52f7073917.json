@@ -1,0 +1,9 @@
+{
+  "back_translation": "He wanted to tell the driver to stop the taxi for him.",
+  "meaning_match": "close",
+  "issues": "Tense mismatch: the Amharic verb 'ፈለገ' is past tense (wanted), whereas the subtitle uses present tense ('wants').",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "He wants to tell the driver to stop the taxi for him.",
+  "text": "ታክሲውን እንዲያቆምለት ለሹፌሩ ሊነግረው ፈለገ።",
+  "est_seconds_at_2_3_wps": 5.2
+}

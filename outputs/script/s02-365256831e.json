@@ -1,0 +1,9 @@
+{
+  "back_translation": "While he was sitting in the back seat and coming...",
+  "meaning_match": "close",
+  "issues": "The Amharic phrase indicates a past continuous action ('was sitting... coming'), whereas the subtitle uses present continuous ('He is sitting... on his way'). Changing to 'He was sitting in the back seat, on his way...' would match the Amharic tense better.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "He is sitting in the back seat, on his way...",
+  "text": "ኋላ ወንበር ተቀምጦ እየመጣ እያለ…",
+  "est_seconds_at_2_3_wps": 4.3
+}

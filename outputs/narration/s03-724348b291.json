@@ -1,0 +1,10 @@
+{
+  "raw": "s03-53e2eaf677.wav",
+  "model": "gemini-2.5-flash-preview-tts",
+  "postproc_version": 3,
+  "strip_instruction": {
+    "cut": false,
+    "reason": "duration 2.3s fits the line (expected ~2.5s)"
+  },
+  "duration_s": 2.27
+}

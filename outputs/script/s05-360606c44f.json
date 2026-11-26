@@ -1,0 +1,9 @@
+{
+  "back_translation": "So he touches his shoulder lightly.",
+  "meaning_match": "close",
+  "issues": "ነካ ያደርገውን means 'taps' or 'touches lightly', making the English subtitle very natural, though 'ነካ ያደርገዋል' literally means makes a light touch.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "So he taps him on the shoulder.",
+  "text": "ስለዚህ ትከሻውን ነካ ያደርገዋል።",
+  "est_seconds_at_2_3_wps": 3.0
+}

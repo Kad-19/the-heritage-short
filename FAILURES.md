@@ -82,4 +82,25 @@ Evidence lines refer to `runs.jsonl` (search by `stage` and `model`).
 - **Evidence:** `runs.jsonl` rows `run_id=smoke-gemini-image`.
 - **Decision:** keyframes stay on Cloudflare Workers AI (FLUX). If Cloudflare is not available in time, the pipeline's labelled-placeholder fallback keeps the film assembling.
 
+## F11. Safety filter flagged an innocent keyframe prompt
+
+- **What broke:** s08 ("the passenger ... both hands raised in apology, eyes wide and guilty, dust settling outside") came back
+  `HTTP 400 AiError: Your output has been flagged. Please choose another prompt`.
+- **Fix:** rephrased as "leaning forward with an apologetic, embarrassed smile, one hand on his chest". Passed first time. The note is kept in the shot's `notes` field.
+
+## F12. FLUX.1 schnell on Workers AI rejects `seed`
+
+- **What broke:** the fallback model failed on the same shot with `Bad input: Additional or unevaluated properties '/seed' at '/' not allowed`, so the fallback never worked.
+- **Fix:** `providers.cf_image` no longer sends `seed` to FLUX.1 schnell. Consequence, written down: fallback images are not reproducible by seed. FLUX.2 klein takes a seed.
+
+## F13. Changing the script on the night burned all three TTS quotas
+
+- **What happened:** the story changed twice (v1 coffee story, then the taxi joke, then the taxi joke rewritten in better Amharic by a native speaker).
+  Each new script needs one TTS call per line. With 10 free calls per model per day, the third script ran
+  `gemini-3.8-flash-tts` → `gemini-3.8-flash-lite-tts` → `gemini-2.5-flash-preview-tts` all into their daily 429, and failed at s09.
+- **Side effect:** s01–s08 came from three different TTS models, so the narrator's voice would change between shots.
+- **Also seen:** `gemini-2.5-flash-preview-tts` sometimes returns `finishReason: OTHER` with no audio for Amharic. It is retryable and passed on retry 3.
+- **Fix:** a second Gemini key (a new project) and a forced regeneration of all 10 lines on one model, `--force narration`, so the voice is consistent.
+- **Lesson:** lock the narration text before spending TTS quota. Text is free to change, audio is not.
+
 <!-- more entries are added as they happen -->

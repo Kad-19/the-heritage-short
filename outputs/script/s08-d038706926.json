@@ -1,0 +1,9 @@
+{
+  "back_translation": "And the passenger, startled, said, \"I never thought you would panic like this; it was just because I wanted you to stop for me.\"",
+  "meaning_match": "close",
+  "issues": "The subtitle slightly condenses the last clause ('ፈልጌ ስለነበር ነው' meaning 'it was because I wanted') into 'I only wanted', but the meaning is well preserved.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "\"I never thought you'd panic like that! I only wanted you to stop.\"",
+  "text": "ተሳፋሪውም ደንግጦ፣ «እንደዚህ ትደነግጣለህ ብዬ ፈጽሞ አላሰብኩም ነበር፤ እንድትቆምልኝ ፈልጌ ስለነበር ነው» አለ።",
+  "est_seconds_at_2_3_wps": 5.7
+}

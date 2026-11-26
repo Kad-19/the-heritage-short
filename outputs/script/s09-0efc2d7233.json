@@ -1,0 +1,9 @@
+{
+  "back_translation": "\"And the somewhat calm driver said to him, 'Actually, you are not the one at fault; I think I got panicked because it's my very first time driving a taxi today…' He said, 'Oh! What were you doing before this?\"'",
+  "meaning_match": "close",
+  "issues": "The subtitle misses the part about the driver being 'somewhat calm' and simplifies the first line, but the core meaning of the dialogue exchange is preserved.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "\"It's not your fault. It's my first day driving a taxi.\" \"Oh! What did you do before?\"",
+  "text": "በመጠኑ የተረጋጋው ሹፌርም፣ «ነገሩስ አንተ አይደለህም ጥፋተኛው፤ ገና ዛሬ ለመጀመሪያ ጊዜ ታክሲ ስለያዝኩ ነው የተደናገጥኩት መሰለኝ…» አለው። «ኧረ! ከዚህ በፊት ምንድነው ትሰራ የነበረው?»",
+  "est_seconds_at_2_3_wps": 7.4
+}

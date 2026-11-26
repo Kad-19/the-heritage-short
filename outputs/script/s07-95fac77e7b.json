@@ -1,0 +1,9 @@
+{
+  "back_translation": "Failing to control the taxi, after tossing it once to the left then to the right, breathing heavily, somehow he stopped it at the edge of the road.",
+  "meaning_match": "close",
+  "issues": "The subtitle slightly condenses the vivid Amharic imagery (like 'ታክሲዋን መቆጣጠር አቅቶት' meaning 'failing to control the taxi' and 'ካንገላታት' meaning 'tossing/bothering it around'), but the overall meaning is preserved.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "He lost control, swung left, then right, and gasping, somehow stopped at the roadside.",
+  "text": "ታክሲዋን መቆጣጠር አቅቶት፣ አንዴ ወደ ግራ ከዚያ ወደ ቀኝ ካንገላታት በኋላ፣ በከባዱ እየተነፈሰ እንደምንም የመንገዱ ጥግ ላይ አቆማት።",
+  "est_seconds_at_2_3_wps": 6.1
+}

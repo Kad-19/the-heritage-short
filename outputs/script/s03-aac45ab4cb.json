@@ -1,0 +1,9 @@
+{
+  "back_translation": "He sees a person he knows by the side of the road.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "when he spots someone he knows by the road.",
+  "text": "የሚያውቀውን ሰው መንገድ ዳር ያያል።",
+  "est_seconds_at_2_3_wps": 3.9
+}

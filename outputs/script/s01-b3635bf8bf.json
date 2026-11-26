@@ -1,0 +1,9 @@
+{
+  "back_translation": "The man has rented a Lada taxi and is coming from Bole.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "A man has hired a Lada taxi and is riding in from Bole.",
+  "text": "ሰውዬው ላዳ ታክሲ ተኮናትሮ ከቦሌ እየመጣ ነው።",
+  "est_seconds_at_2_3_wps": 5.7
+}

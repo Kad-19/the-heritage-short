@@ -2,13 +2,13 @@
 
 | shot | match | back-translation | issues |
 |---|---|---|---|
-| s01 | same | Addis Ababa, morning. Blue and white Lada taxis have filled the road. |  |
-| s02 | same | A passenger sitting on the back seat looks at the city through the window. |  |
-| s03 | close | The driver, being quiet, drives very slowly and carefully. | The intended subtitle adds 'The driver says nothing' which introduces speech that isn't in the Amharic ('ዝም ብሎ' means quietly or just doing something without a fuss, not necessarily not speaking), and duplicates 'very' for caution. |
-| s04 | same | Suddenly the passenger saw his friend by the roadside. |  |
-| s05 | same | He tapped the driver on the shoulder and said to him, 'Please stop for me here.' |  |
-| s06 | close | The driver shouted in shock! | The intended subtitle uses 'screams' instead of 'shouted' and 'sheer terror' instead of 'shock', but the meaning is well preserved. |
-| s07 | close | The taxi, swaying back and forth, crossed the road and stopped with great difficulty. | The narration includes details about swaying back and forth ('ወዲያ ወዲህ እየተንገዳገደ') and stopping with great difficulty ('በብዙ መከራም ቆመ') which are simplified or omitted in the subtitle's 'barely manages to stop'. |
-| s08 | same | Startled, the passenger said, 'Sorry! I didn't intend to scare you.' |  |
-| s09 | same | And the driver, trembling, said, "No problem... today is my first day driving a taxi." |  |
-| s10 | same | «For the past twenty years... I used to drive a hearse.» |  |
+| s01 | same | The man has rented a Lada taxi and is coming from Bole. |  |
+| s02 | close | While he was sitting in the back seat and coming... | The Amharic phrase indicates a past continuous action ('was sitting... coming'), whereas the subtitle uses present continuous ('He is sitting... on his way'). Changing to 'He was sitting in the back seat, on his way...' would match the Amharic tense better. |
+| s03 | same | He sees a person he knows by the side of the road. |  |
+| s04 | close | He wanted to tell the driver to stop the taxi for him. | Tense mismatch: the Amharic verb 'ፈለገ' is past tense (wanted), whereas the subtitle uses present tense ('wants'). |
+| s05 | close | So he touches his shoulder lightly. | ነካ ያደርገውን means 'taps' or 'touches lightly', making the English subtitle very natural, though 'ነካ ያደርገዋል' literally means makes a light touch. |
+| s06 | different | Just then, in an instant, the taxi was as if it had never been. The driver, whose shoulder was touched, started screaming in shock. | The Amharic text means the taxi vanished ('እንደልነበረች ሆነች' - became as if it wasn't there) and the driver's shoulder was touched, whereas the subtitle says the taxi 'went to pieces' and omits the shoulder touch entirely. |
+| s07 | close | Failing to control the taxi, after tossing it once to the left then to the right, breathing heavily, somehow he stopped it at the edge of the road. | The subtitle slightly condenses the vivid Amharic imagery (like 'ታክሲዋን መቆጣጠር አቅቶት' meaning 'failing to control the taxi' and 'ካንገላታት' meaning 'tossing/bothering it around'), but the overall meaning is preserved. |
+| s08 | close | And the passenger, startled, said, "I never thought you would panic like this; it was just because I wanted you to stop for me." | The subtitle slightly condenses the last clause ('ፈልጌ ስለነበር ነው' meaning 'it was because I wanted') into 'I only wanted', but the meaning is well preserved. |
+| s09 | close | "And the somewhat calm driver said to him, 'Actually, you are not the one at fault; I think I got panicked because it's my very first time driving a taxi today…' He said, 'Oh! What were you doing before this?"' | The subtitle misses the part about the driver being 'somewhat calm' and simplifies the first line, but the core meaning of the dialogue exchange is preserved. |
+| s10 | close | In a funeral service organization... transporting corpses by car. | The word "driving" in the subtitle is a bit odd; "transporting" or "carrying" is more accurate to the Amharic "ማጓጓዝ". |
