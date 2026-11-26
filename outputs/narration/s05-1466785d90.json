@@ -1,11 +1,11 @@
 {
   "raw": "s05-fc359bb4f6.wav",
-  "model": "gemini-3.8-flash-lite-tts",
+  "model": "gemini-3.8-flash-tts",
   "postproc_version": 3,
   "strip_instruction": {
     "cut": true,
-    "cut_at_s": 7.5,
+    "cut_at_s": 6.86,
     "pause_s": 1.2
   },
-  "duration_s": 2.16
+  "duration_s": 1.99
 }

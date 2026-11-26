@@ -1,10 +1,11 @@
 {
   "raw": "s04-821aee8704.wav",
-  "model": "gemini-2.5-flash-preview-tts",
+  "model": "gemini-3.8-flash-tts",
   "postproc_version": 3,
   "strip_instruction": {
-    "cut": false,
-    "reason": "duration 2.9s fits the line (expected ~3.4s)"
+    "cut": true,
+    "cut_at_s": 7.76,
+    "pause_s": 1.36
   },
-  "duration_s": 2.9
+  "duration_s": 3.64
 }

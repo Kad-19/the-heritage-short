@@ -111,6 +111,14 @@ def run(ctx: Ctx) -> dict[str, Path]:
     for shot in sb["shots"]:
         key = key_for(ctx, shot, refs)
         path = d / f"{shot['id']}-{key[:10]}.png"
+        if not path.exists() and "keyframes" not in ctx.force:
+            # content-addressed: same inputs under another shot id (e.g. after reordering shots) is the same image
+            twin = next((p for p in d.glob(f"*-{key[:10]}.png") if not p.name.endswith("-fallback.png")), None)
+            if twin:
+                import shutil
+                shutil.copy(twin, path)
+                if twin.with_suffix(".json").exists():
+                    shutil.copy(twin.with_suffix(".json"), path.with_suffix(".json"))
         if path.exists() and "keyframes" not in ctx.force:
             record_cache_hit(ctx, stage="keyframes", shot=shot["id"], model=_img_models(ctx)[0], cache_key=key, output=path)
             out[shot["id"]] = path
