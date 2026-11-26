@@ -1,0 +1,9 @@
+{
+  "back_translation": "Every morning, before the sun rose, my grandmother used to kindle a fire.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "Every morning, before the sun rose, my grandmother lit the fire.",
+  "text": "በየማለዳው፣ ፀሐይ ሳትወጣ፣ አያቴ እሳት ታቀጣጥል ነበር።",
+  "est_seconds_at_2_3_wps": 4.8
+}

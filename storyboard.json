@@ -22,18 +22,36 @@
     }
   ],
   "models": {
-    "text": {"models": ["gemini-3.8-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash"]},
+    "text": {
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
+        "gemini-3.1-flash-lite"
+      ]
+    },
     "tts": {
-      "models": ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"],
+      "models": [
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-2.5-flash-preview-tts"
+      ],
       "voice": "Sulafat",
       "style": "Read this Amharic line in a warm, slow, gentle voice, like a young woman quietly remembering her grandmother"
     },
     "image": {
-      "models": ["@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"],
+      "models": [
+        "@cf/black-forest-labs/flux-2-klein-4b",
+        "@cf/black-forest-labs/flux-1-schnell"
+      ],
       "steps": 4,
       "size": 1024
     },
-    "video": {"model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers", "resolution": "480p", "frames": 81, "steps": 30}
+    "video": {
+      "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+      "resolution": "480p",
+      "frames": 81,
+      "steps": 30
+    }
   },
   "music": {
     "provider": "auto",
@@ -44,11 +62,26 @@
     "chosen_candidate": null,
     "music_gain_db": -8,
     "cues": [
-      {"at_shot": "s01", "intent": "a lone krar pluck in the dark before dawn: quiet, patient"},
-      {"at_shot": "s04", "intent": "warmth enters as the neighbours arrive: a soft pad underneath"},
-      {"at_shot": "s08", "intent": "thin out to almost nothing: distance and loneliness"},
-      {"at_shot": "s09", "intent": "the opening theme returns as she lights the fire"},
-      {"at_shot": "s11", "intent": "resolve gently on the home note and fade under the end card"}
+      {
+        "at_shot": "s01",
+        "intent": "a lone krar pluck in the dark before dawn: quiet, patient"
+      },
+      {
+        "at_shot": "s04",
+        "intent": "warmth enters as the neighbours arrive: a soft pad underneath"
+      },
+      {
+        "at_shot": "s08",
+        "intent": "thin out to almost nothing: distance and loneliness"
+      },
+      {
+        "at_shot": "s09",
+        "intent": "the opening theme returns as she lights the fire"
+      },
+      {
+        "at_shot": "s11",
+        "intent": "resolve gently on the home note and fade under the end card"
+      }
     ]
   },
   "shots": [
@@ -73,7 +106,9 @@
       "beat": "Washing the green beans",
       "reason": "Insert on her hands: introduces the grandmother through her care and patience before we see her face, and shows the first step of the ceremony.",
       "shot_size": "insert",
-      "characters": ["grandmother"],
+      "characters": [
+        "grandmother"
+      ],
       "image_prompt": "close-up of the grandmother's wrinkled hands washing raw green coffee beans in a small clay bowl of water, sitting on a low stool inside a dim tukul, firelight on her hands and the edge of her white netela",
       "motion_prompt": "her hands gently turn the beans in the water, ripples spread, firelight flickers, camera static",
       "camera": "static",
@@ -89,7 +124,9 @@
       "beat": "The roast and the smell",
       "reason": "The smell is the hero of the story: this close shot of smoke curling up from the black, shining beans makes the invisible invitation visible.",
       "shot_size": "close",
-      "characters": ["grandmother"],
+      "characters": [
+        "grandmother"
+      ],
       "image_prompt": "coffee beans roasting dark and glossy in a flat iron pan over glowing charcoal, fragrant smoke curling upward, the grandmother's hand stirring with a small metal rod, warm orange glow",
       "motion_prompt": "smoke curls upward and drifts out of frame, the beans are stirred, camera slowly tilts up following the smoke",
       "camera": "tilt_up",
@@ -121,7 +158,9 @@
       "beat": "Abol: the first cup",
       "reason": "Names the first of the three rounds; the pour from the jebena is the most recognisable image of the ceremony for an Ethiopian viewer.",
       "shot_size": "close",
-      "characters": ["grandmother"],
+      "characters": [
+        "grandmother"
+      ],
       "image_prompt": "a black clay jebena coffee pot pouring a thin stream of dark coffee into small white handleless sini cups on a wooden tray, fresh green grass scattered on the floor, frankincense smoke from a small clay burner, the grandmother's hand holding the jebena",
       "motion_prompt": "coffee pours in a thin stream into the cup, incense smoke drifts, camera static",
       "camera": "static",
@@ -137,7 +176,9 @@
       "beat": "Tona: the second cup",
       "reason": "Medium shot of the grandmother among neighbours: we finally see her face and her role, the one who listens.",
       "shot_size": "medium",
-      "characters": ["grandmother"],
+      "characters": [
+        "grandmother"
+      ],
       "image_prompt": "inside a warm tukul, the grandmother sitting on a low stool behind the coffee tray, smiling softly and listening while two neighbour women laugh, morning light through the doorway, small cups in their hands",
       "motion_prompt": "the women laugh gently, the grandmother nods, camera slowly pushes in toward her",
       "camera": "push_in",
@@ -153,7 +194,9 @@
       "beat": "Bereka: the blessing",
       "reason": "Close-up for feeling: the third cup is the emotional centre of the film, so we hold on her face as she blesses the room.",
       "shot_size": "medium_close",
-      "characters": ["grandmother"],
+      "characters": [
+        "grandmother"
+      ],
       "image_prompt": "portrait of the grandmother holding a small white coffee cup near her chest, eyes half closed in a quiet blessing, golden sunrise light on her face, soft smoke in the background",
       "motion_prompt": "she closes her eyes slowly and smiles, smoke drifts behind her, camera very slowly pushes in",
       "camera": "push_in",
@@ -169,7 +212,9 @@
       "beat": "A city where nobody knocks",
       "reason": "The turn of the story: a cold, blue, lonely frame that answers the warm village shots and puts the diaspora viewer inside the film.",
       "shot_size": "wide",
-      "characters": ["grandchild"],
+      "characters": [
+        "grandchild"
+      ],
       "image_prompt": "the grandchild sitting alone by a rainy window in a small apartment in a cold northern city at dusk, looking at her phone, blue evening light, city lights blurred through the rain, a closed door behind her",
       "motion_prompt": "rain runs down the window, city lights blink, camera slowly pulls out",
       "camera": "pull_out",
@@ -185,7 +230,9 @@
       "beat": "She lights the fire herself",
       "reason": "The decision: she repeats her grandmother's ritual from shot 1 to 3; the matching action ties the two halves of the film together.",
       "shot_size": "medium",
-      "characters": ["grandchild"],
+      "characters": [
+        "grandchild"
+      ],
       "image_prompt": "the grandchild roasting coffee beans in a small pan on a gas stove in a narrow apartment kitchen early in the morning, fragrant smoke rising, warm light returning to the room, a black clay jebena on the counter",
       "motion_prompt": "smoke rises from the pan, she gently shakes the pan, camera slowly pushes in",
       "camera": "push_in",
@@ -201,7 +248,9 @@
       "beat": "Someone knocks",
       "reason": "The payoff: the smell does in the city what it did in the village; a stranger at the door shows the ritual still works far from home.",
       "shot_size": "medium",
-      "characters": ["grandchild"],
+      "characters": [
+        "grandchild"
+      ],
       "image_prompt": "an apartment door opened onto a building hallway, a smiling older neighbour standing in the doorway, the grandchild holding a black clay jebena and inviting him in, wisps of coffee smoke drifting into the hallway, warm light from inside",
       "motion_prompt": "the door swings open, the neighbour smiles, smoke drifts into the hallway, camera pans gently left",
       "camera": "pan_left",

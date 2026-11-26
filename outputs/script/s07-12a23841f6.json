@@ -1,0 +1,9 @@
+{
+  "back_translation": "Third, bereka, was a blessing. Nobody used to leave before the blessing.",
+  "meaning_match": "close",
+  "issues": "The subtitle interprets 'bereka' as 'the third cup' (contextual adaptation of the coffee ceremony), which is not literally in the Amharic text. Also, 'ምርቃት' means blessing, so the literal translation repeats 'blessing' rather than substituting 'third cup'.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "The third, bereka, was the blessing. Nobody left before the third cup.",
+  "text": "ሦስተኛው፣ በረካ፣ ምርቃት ነበር። ማንም ከበረካ በፊት አይሄድም ነበር።",
+  "est_seconds_at_2_3_wps": 5.2
+}

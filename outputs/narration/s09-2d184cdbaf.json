@@ -1,0 +1,11 @@
+{
+  "raw": "s09-9e2c02ed28.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 10.72,
+    "pause_s": 2.42
+  },
+  "duration_s": 5.72
+}

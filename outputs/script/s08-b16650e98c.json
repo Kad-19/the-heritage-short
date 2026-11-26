@@ -1,0 +1,9 @@
+{
+  "back_translation": "Now I live far away; in a city where no one knocks on the door.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "Now I live far away, in a city where nobody knocks.",
+  "text": "አሁን የምኖረው ሩቅ ነው፤ ማንም በር በማያንኳኳበት ከተማ።",
+  "est_seconds_at_2_3_wps": 4.8
+}

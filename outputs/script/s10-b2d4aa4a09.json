@@ -1,0 +1,9 @@
+{
+  "back_translation": "The aroma went out to the hallway. Then someone knocked on the door.",
+  "meaning_match": "close",
+  "issues": "The subtitle omitted the translation for 'በሩን' (the door) and 'አንኳኳ' (knocked, though 'knock' is implied in 'knocked'). However, the meaning is well understood.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "The smell went out into the hallway. And then someone knocked.",
+  "text": "መዓዛው ወደ ኮሪደሩ ወጣ። ከዚያም አንድ ሰው በሩን አንኳኳ።",
+  "est_seconds_at_2_3_wps": 4.8
+}

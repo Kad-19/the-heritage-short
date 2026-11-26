@@ -1,0 +1,9 @@
+{
+  "back_translation": "That was her scented call. Neighbours would come without being called.",
+  "meaning_match": "close",
+  "issues": "\"ማዓዛ ጥሪዋ\" literally means \"her scented call\" or \"her fragrance's call\", so translating it strictly as \"That smell was her invitation\" is a slight interpretation, though contextually understandable.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "That smell was her invitation. The neighbours came without being called.",
+  "text": "ያ መዓዛ ጥሪዋ ነበር። ጎረቤቶች ሳይጠሩ ይመጡ ነበር።",
+  "est_seconds_at_2_3_wps": 4.8
+}

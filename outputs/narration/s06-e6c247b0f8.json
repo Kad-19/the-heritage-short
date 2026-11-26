@@ -1,0 +1,11 @@
+{
+  "raw": "s06-8de17864ce.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 8.94,
+    "pause_s": 1.54
+  },
+  "duration_s": 4.03
+}

@@ -1,0 +1,9 @@
+{
+  "back_translation": "But one morning I washed the coffee, and I lit the fire.",
+  "meaning_match": "close",
+  "issues": "\"ቡናውን\" literally translates to \"the coffee\" rather than \"the beans\", though in the context of coffee preparation, washing the coffee usually implies washing the coffee cherries/beans.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "But one morning, I washed the beans, and I lit the fire.",
+  "text": "አንድ ማለዳ ግን ቡናውን አጠብኩ፤ እሳቱንም አቀጣጠልኩ።",
+  "est_seconds_at_2_3_wps": 5.2
+}

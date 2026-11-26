@@ -1,0 +1,9 @@
+{
+  "back_translation": "She used to wash the green coffee slowly; it was as if she was counting them one by one.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "She washed the green beans slowly, as if counting them one by one.",
+  "text": "አረንጓዴውን ቡና ቀስ ብላ ታጥብ ነበር፤ አንድ በአንድ የምትቆጥረው ይመስል።",
+  "est_seconds_at_2_3_wps": 5.7
+}

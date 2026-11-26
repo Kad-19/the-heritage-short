@@ -67,7 +67,7 @@ def run(ctx: Ctx) -> int:
 
         ok, msg = _try(ctx, "kaggle", "kaggle", "api", lambda: requests.get(
             "https://www.kaggle.com/api/v1/kernels/list", params={"user": secret("KAGGLE_USERNAME"), "pageSize": 1},
-            auth=(secret("KAGGLE_USERNAME"), secret("KAGGLE_KEY")), timeout=30).status_code)
+            auth=(secret("KAGGLE_USERNAME"), secret("KAGGLE_KEY")), timeout=30).raise_for_status() or "authenticated")
         report["results"]["kaggle"] = msg
         print(f"kaggle api                                     {msg}")
     else:

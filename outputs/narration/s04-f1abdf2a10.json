@@ -1,0 +1,11 @@
+{
+  "raw": "s04-be154d9ed9.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 13.3,
+    "pause_s": 4.16
+  },
+  "duration_s": 6.41
+}

@@ -1,0 +1,11 @@
+{
+  "raw": "s07-4cf35fadbc.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 9.42,
+    "pause_s": 1.7
+  },
+  "duration_s": 6.85
+}

@@ -1,0 +1,10 @@
+{
+  "s05": {
+    "model": "gemini-3.1-flash-lite",
+    "transcript": "يا مجمّروا سيني، أبول لأورينبّر.\n\nLanguage: Arabic. No English is spoken."
+  },
+  "s04": {
+    "model": "gemini-3.1-flash-lite",
+    "transcript": "Yamahasa teruhuanappur. Gorobi twit saita ruimet unappur.\n\nLanguage: Ainu\nEnglish: No"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "raw": "s10-c20f81af5d.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 9.78,
+    "pause_s": 1.84
+  },
+  "duration_s": 5.45
+}

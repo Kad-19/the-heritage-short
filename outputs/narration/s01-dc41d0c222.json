@@ -1,0 +1,11 @@
+{
+  "raw": "s01-d5419e3813.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 10.14,
+    "pause_s": 1.24
+  },
+  "duration_s": 5.62
+}

@@ -220,3 +220,8 @@ def trim_silence(pcm: bytes, rate: int, thresh: float = 0.01, pad_s: float = 0.0
     s, e = max(0, idx[0] - pad), min(a.size, idx[-1] + pad)
     return (a[s:e] * 32768).clip(-32768, 32767).astype("<i2").tobytes()
 
+
+
+def read_wav_pcm(path) -> tuple[bytes, int]:
+    with wave.open(str(path)) as w:
+        return w.readframes(w.getnframes()), w.getframerate()

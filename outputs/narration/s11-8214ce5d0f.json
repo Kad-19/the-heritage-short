@@ -1,0 +1,11 @@
+{
+  "raw": "s11-c114b0dfc6.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 8.3,
+    "pause_s": 1.28
+  },
+  "duration_s": 3.4
+}

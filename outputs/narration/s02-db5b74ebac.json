@@ -1,0 +1,11 @@
+{
+  "raw": "s02-b055893cd1.wav",
+  "model": "cache",
+  "postproc_version": 1,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 9.84,
+    "pause_s": 2.36
+  },
+  "duration_s": 5.5
+}

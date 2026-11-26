@@ -1,0 +1,9 @@
+{
+  "back_translation": "When the coffee turned dark and shone, its aroma would leave the house ahead of her.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "When the beans turned black and shone, the smell left the house before she did.",
+  "text": "ቡናው ጠቁሮ ሲያብረቀርቅ፣ መዓዛው ከእሷ ቀድሞ ከቤት ይወጣ ነበር።",
+  "est_seconds_at_2_3_wps": 6.5
+}
