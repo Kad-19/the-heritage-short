@@ -13,6 +13,6 @@ And the free tier gave me only 10 voice clips a day. So I wrote code that finds 
 And the people who listened to my first version told me which Amharic words sounded wrong, so I fixed those lines.
 
 Made with AI: voice by Gemini TTS, pictures by FLUX, music by ACE-Step. The characters are fictional.
-Code: <GITHUB URL>
+Code: https://github.com/Kad-19/the-heritage-short
 
 #Ethiopia #Amharic #AddisAbaba #AIfilm

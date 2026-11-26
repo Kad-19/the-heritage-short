@@ -14,7 +14,7 @@ and `outputs/final/report.json` (timeline, loudness, which source each shot used
 You need Python 3.11+ and git. FFmpeg is installed by pip (`imageio-ffmpeg`); you do not need a system FFmpeg.
 
 ```bash
-git clone <this repo> && cd heritage-short
+git clone https://github.com/Kad-19/the-heritage-short && cd the-heritage-short
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt

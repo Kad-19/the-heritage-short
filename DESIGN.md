@@ -59,15 +59,19 @@ and, where a word is still wrong, rewritten in simpler or more common Amharic wo
 
 **Limits of this test:** a summary, not quotes, and no per-tester detail. For test 2 I will keep each tester's reply.
 
-## 3. User test 2: near-final cut
+## 3. User test 2: near-final film
 
-_Status: pending._
+**What was tested:** `outputs/final/the-taxi-driver_9x16.mp4` (79.6 s, with the test-1 pronunciation fixes), sent to 3 people from the audience on 26 Nov evening.
 
-| tester | where they watched | what they said | what I changed |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+**What they said** (summary relayed by me from the three testers; individual replies not kept word for word):
+> Everything looks good.
+
+**What I take from it**
+- No tester raised the three words from test 1 again, so the clearer delivery on s04 to s06 seems to have worked. I treat this as weak evidence: nobody was asked about those words directly.
+- Nobody asked for a change, so **no storyboard change came out of test 2**. I did not invent one.
+
+**Limits of this test:** a short summary from people I know; it says the film works, not why. A better test 2 would ask each person
+where they laughed and whether they noticed the white-flower clue before the punchline (the questions are in my notes, but I did not get answers to each).
 
 ## 4. Storyboard changes caused by the tests
 

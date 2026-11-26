@@ -1,6 +1,6 @@
 # The Taxi Driver: report
 
-_Draft for me to edit before submitting. Repo: <GITHUB URL>. Film: <9:16 LINK>, <16:9 LINK>._
+_Draft for me to edit before submitting. Repo: https://github.com/Kad-19/the-heritage-short. Film: <9:16 LINK>, <16:9 LINK>._
 
 ## What I set out to make, and for whom
 
@@ -26,7 +26,7 @@ The changes are in DESIGN.md section 4 and in the `notes` of each shot.
 
 I only kept a summary of test 1, not each person's words. That was a mistake, and for test 2 I kept their replies.
 
-**Test 2 (near-final film, 3 people):** <FILL IN AFTER TEST 2: what they said, what I changed>
+**Test 2 (near-final film, 3 people):** "everything looks good". Nobody raised the three words again, so the fix seems to have worked, but nobody was asked about them directly. No change came out of test 2, and I did not make one up. Again I only have a summary, which is the weakest part of my design process.
 
 ## The hardest problem
 
@@ -36,7 +36,7 @@ So I could not just regenerate.
 
 I measured the pauses in every audio file. Every one had the same shape: about 7 seconds of speech (the instruction),
 a long pause, then the Amharic line. I added a step that cuts at that pause. It cost zero new calls and brought the cut to 79.5 s.
-I check that it cut in the right place by asking another model to transcribe the clips: no English was left.
+I checked that it cut in the right place by asking another model to transcribe the clips: no English was left.
 Funny side result: the model wrote my Amharic in Arabic letters and said the language was "Arabic", once "Ainu".
 
 Later, a longer instruction moved the pause past my search window, so now the cutter chooses the pause that leaves a clip
