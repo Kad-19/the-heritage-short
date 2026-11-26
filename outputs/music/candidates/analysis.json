@@ -1,0 +1,26 @@
+{
+  "cand1": {
+    "duration_s": 80.0,
+    "voice_band_energy": 0.434,
+    "centroid_hz": 266,
+    "loudness_range_db": 33.3,
+    "onsets_per_min": 33.0,
+    "silent_frac": 0.105
+  },
+  "cand2": {
+    "duration_s": 80.0,
+    "voice_band_energy": 0.657,
+    "centroid_hz": 357,
+    "loudness_range_db": 42.0,
+    "onsets_per_min": 38.2,
+    "silent_frac": 0.12
+  },
+  "cand3": {
+    "duration_s": 80.0,
+    "voice_band_energy": 0.404,
+    "centroid_hz": 282,
+    "loudness_range_db": 22.5,
+    "onsets_per_min": 34.5,
+    "silent_frac": 0.059
+  }
+}

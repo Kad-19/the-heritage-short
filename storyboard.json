@@ -59,7 +59,7 @@
     "bpm": 72,
     "key": "C major",
     "seed": 4242,
-    "chosen_candidate": null,
+    "chosen_candidate": "acestep_cand3.wav",
     "music_gain_db": -8,
     "cues": [
       {
@@ -282,7 +282,7 @@
     "lines": [
       "ሦስተኛው ሲኒ  ·  The Third Cup",
       "Made with AI",
-      "Voice: Gemini TTS  ·  Pictures: FLUX  ·  Score: generated in code",
+      "Voice: Gemini TTS  ·  Pictures: FLUX  ·  Score: ACE-Step 1.5",
       "The characters are fictional."
     ],
     "duration_s": 3.5,
