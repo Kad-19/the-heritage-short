@@ -43,15 +43,21 @@ So: the clue (a silent, slow, solemn driver, white flowers on the dashboard) is 
 **Constraints.** 60 to 90 seconds, free tiers only, one evening. The TTS free tier is 10 calls per model per day (FAILURES.md F4), so the
 storyboard has 10 shots: one call each.
 
-## 2. User test 1: radio cut of "First Day" (narration + score on black, with subtitles)
+## 2. User test 1: radio cut of "The Taxi Driver" (narration + score on black, with subtitles)
 
-_Status: pending. To be filled with what real testers said. Nothing here is invented._
+**What was tested:** `outputs/final/radio_cut.mp4` (80.7 s), sent to 3 people from the audience on 26 Nov evening.
 
-| tester (role, no names) | where they watched | what they said | what I will change |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+**What they said** (summary relayed by me from the three testers; I did not keep their individual messages word for word):
+> Mostly good and understandable, but the pronunciation is weak on some words.
+
+**What I take from it**
+- The story and the punchline work in audio only: the joke was understood without any pictures.
+- The weak point is the TTS voice's Amharic pronunciation on some words, the same risk the brief warns about ("names and places are where TTS goes wrong most often").
+
+**What I will change** (see section 4): the lines with the badly pronounced words are regenerated with a slower, clearer delivery instruction
+and, where a word is still wrong, rewritten in simpler or more common Amharic wording with the same meaning.
+
+**Limits of this test:** a summary, not quotes, and no per-tester detail. For test 2 I will keep each tester's reply.
 
 ## 3. User test 2: near-final cut
 
