@@ -1,5 +1,5 @@
 {
-  "run_id": "20261126T213938-0b380a",
+  "run_id": "20261126T231153-80bc68",
   "mode": "live",
   "radio": false,
   "total_s": 79.631,
@@ -48,7 +48,7 @@
       "lead": 0.5,
       "narr_dur": 4.36,
       "source": "ken_burns",
-      "keyframe": "outputs/keyframes/s01-79c1cdbb39.png"
+      "keyframe": "outputs/keyframes/s01-141efb8966.png"
     },
     {
       "id": "s02",
@@ -132,5 +132,5 @@
       "keyframe": "outputs/keyframes/s10-51acaaf178.png"
     }
   ],
-  "assembly_latency_s": 23.51
+  "assembly_latency_s": 21.55
 }

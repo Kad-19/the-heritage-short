@@ -91,7 +91,7 @@
       "reason": "Establishing shot: tells the viewer where we are (a busy Addis street) and shows the famous blue-and-white Lada taxis that make the joke local.",
       "shot_size": "extreme_wide",
       "characters": [],
-      "image_prompt": "a busy street in Addis Ababa on a sunny morning, several classic blue-and-white Lada taxis in traffic, jacaranda trees with purple flowers, people on the pavements, hills in the distance",
+      "image_prompt": "a busy street in Addis Ababa on a rainy morning, several classic blue-and-white Lada taxis in traffic, jacaranda trees with purple flowers, people on the pavements, hills in the distance",
       "motion_prompt": "taxis move slowly along the road, leaves sway, camera slowly pushes in",
       "camera": "push_in",
       "seed": 2001,
