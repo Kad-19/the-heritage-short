@@ -74,4 +74,12 @@ Evidence lines refer to `runs.jsonl` (search by `stage` and `model`).
   `uv sync` and the documented `generate_music()` API, with three fixed seeds in one batch.
 - **Meanwhile:** the film uses the procedural score (`pipeline/music.py`), so nothing waits on the GPU.
 
+## F10. No free image generation on the Gemini key
+
+- **What I tried:** while the Cloudflare token was missing, I tested Gemini image models as a backup keyframe provider:
+  `gemini-3.1-flash-lite-image`, `gemini-3.1-flash-image`, `gemini-2.5-flash-image`.
+- **Result:** all three returned 429 on the very first call (`GenerateRequestsPerDayPerProjectPerModel-FreeTier`), so the free quota is effectively zero, which matches the brief (Nano Banana is behind billing).
+- **Evidence:** `runs.jsonl` rows `run_id=smoke-gemini-image`.
+- **Decision:** keyframes stay on Cloudflare Workers AI (FLUX). If Cloudflare is not available in time, the pipeline's labelled-placeholder fallback keeps the film assembling.
+
 <!-- more entries are added as they happen -->
