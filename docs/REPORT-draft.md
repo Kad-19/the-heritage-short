@@ -24,7 +24,7 @@ What I changed: I regenerated those three lines (s04, s05, s06) with a slower, c
 15.5 seconds long, and the scream lost all its energy. So I asked for clear words but a fast, alarmed second sentence: 5.9 s.
 The changes are in DESIGN.md section 4 and in the `notes` of each shot.
 
-I only kept a summary of test 1, not each person's words. That was a mistake, and for test 2 I kept their replies.
+I only kept a summary of test 1, not each person's words. That was a mistake.
 
 **Test 2 (near-final film, 3 people):** "everything looks good". Nobody raised the three words again, so the fix seems to have worked, but nobody was asked about them directly. No change came out of test 2, and I did not make one up. Again I only have a summary, which is the weakest part of my design process.
 

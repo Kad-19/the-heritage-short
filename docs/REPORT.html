@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8"><title>The Taxi Driver - report</title>
+<style>
+@page { size: A4; margin: 18mm 18mm; }
+body { font-family: "Segoe UI", "Nyala", "Ebrima", Arial, sans-serif; font-size: 10.5pt; line-height: 1.5; color:#1a1a1a; }
+h1 { font-size: 20pt; margin: 0 0 4pt; }
+h2 { font-size: 13pt; margin: 16pt 0 4pt; border-bottom: 1px solid #ccc; padding-bottom: 2pt; }
+p, li { margin: 4pt 0; }
+code { font-family: Consolas, monospace; font-size: 9.5pt; background:#f2f2f2; padding: 0 2px; }
+a { color:#1a4fa0; }
+</style></head><body><h1>The Taxi Driver: report</h1>
+<p><strong>Repository:</strong> https://github.com/Kad-19/the-heritage-short<br />
+<strong>Author:</strong> Kad-19 · 10 Academy TRP2 Week 0 · 26 November 2026</p>
+<h2>What I set out to make, and for whom</h2>
+<p>An 80-second film in Amharic with English subtitles. It retells a joke everyone in Addis has heard some version of:
+a passenger in a blue-and-white Lada taxi taps the driver on the shoulder, the driver screams and nearly crashes,
+and then explains it is his first day in a taxi. For twenty years he drove a hearse.</p>
+<p>It is for Ethiopians in Addis and abroad, 18 to 40, watching on a phone. I wanted a real laugh at the end,
+and the feeling of "I have to send this to someone". I wrote this down in DESIGN.md before generating anything for this story.</p>
+<p>I started the evening with a different story, a quiet one about a grandmother's coffee ceremony. I switched to the joke
+at about 20:00. I think a joke is a better fit for a phone feed, and it is a story people actually retell. That switch cost me
+TTS quota (more below). The first storyboard is kept in <code>docs/</code>.</p>
+<h2>What I learned from my audience</h2>
+<p><strong>Test 1 (radio cut, 3 people):</strong> the joke worked as audio only. They understood it and got the punchline.
+But they said the pronunciation was weak on some words, and named three: እንዲያቆምለት, ትከሻውን, በድንጋጤ.</p>
+<p>What I changed: I regenerated those three lines (s04, s05, s06) with a slower, clearer delivery. The first try made s06
+15.5 seconds long, and the scream lost all its energy. So I asked for clear words but a fast, alarmed second sentence: 5.9 s.
+The changes are in DESIGN.md section 4 and in the <code>notes</code> of each shot.</p>
+<p>I only kept a summary of test 1, not each person's words. That was a mistake.</p>
+<p><strong>Test 2 (near-final film, 3 people):</strong> "everything looks good". Nobody raised the three words again, so the fix seems to have worked, but nobody was asked about them directly. No change came out of test 2, and I did not make one up. Again I only have a summary, which is the weakest part of my design process.</p>
+<h2>The hardest problem</h2>
+<p>Gemini TTS read my English style instruction out loud before every Amharic line. My first radio cut was 185 seconds instead of 80.
+At the same time I found out the free TTS tier allows only 10 requests per model per day, and I had used them.
+So I could not just regenerate.</p>
+<p>I measured the pauses in every audio file. Every one had the same shape: about 7 seconds of speech (the instruction),
+a long pause, then the Amharic line. I added a step that cuts at that pause. It cost zero new calls and brought the cut to 79.5 s.
+I checked that it cut in the right place by asking another model to transcribe the clips: no English was left.
+Funny side result: the model wrote my Amharic in Arabic letters and said the language was "Arabic", once "Ainu".</p>
+<p>Later, a longer instruction moved the pause past my search window, so now the cutter chooses the pause that leaves a clip
+closest to the expected length of the line (0.13 s per Amharic character, measured).
+FAILURES.md F3, F4 and EXPERIMENTS.md E2, E3, E11, E14.</p>
+<h2>A suggested practice that beat my instinct</h2>
+<p><strong>A reference sheet before keyframes.</strong> My instinct was to just describe the characters well in every prompt.
+With the reference sheets, the driver has the same cap, moustache and cardigan in all his shots.
+But the practice only worked after I changed it: passing the whole sheet made FLUX copy the sheet's layout
+(two figures on a cream background) in 4 of 7 shots. Passing only the portrait half fixed it: 0 of 7. (EXPERIMENTS.md E5.)</p>
+<h2>A suggested practice that did not work for me (yet)</h2>
+<p><strong>Generate narration line by line, one file per shot.</strong> It is good for caching, and the walkthrough edit depends on it.
+But on a free tier with 10 TTS requests per day, one call per line means one full narration pass per day.
+I changed the script three times and burned through three TTS models and a second key. In the end the narration
+came from two models. For the next film I would lock the text first, or generate the whole script in one call and split it. (FAILURES.md F13.)</p>
+<h2>Ceiling work</h2>
+<ul>
+<li><strong>Measuring music instead of guessing:</strong> I generated 3 ACE-Step candidates per score on Kaggle and chose the one with the
+  least energy in the voice band (300–3000 Hz) and the steadiest level. The Ethio-jazz caption gave much less voice-band energy
+  than my first ambient caption (0.18 vs 0.40). (E8.)</li>
+<li><strong>Testing whether a model can check Amharic speech:</strong> it cannot identify the language, though it hears the sounds. (E4.)</li>
+<li><strong>A pipeline that keeps going when providers fail:</strong> model chains in the storyboard, a per-day quota detected and skipped instead of
+  waited on, placeholders that are never cached, and content-addressed caching. After a 1.5-hour dropout and three story changes,
+  re-runs cost a handful of calls (143 cache hits vs 121 generations in runs.jsonl).</li>
+</ul>
+<h2>What I would build next</h2>
+<ul>
+<li>Run Wan 2.2 on Kaggle for the three action shots (scream, swerve, hearse). I spent the GPU time on music instead.</li>
+<li>A one-call narration mode: the whole script in one TTS request, split on pauses, to fit the free tier.</li>
+<li>A small web page where a relative types a joke or a story in Amharic and gets a film back.</li>
+</ul></body></html>
