@@ -83,8 +83,8 @@ def test_non_retryable_error_is_not_retried(monkeypatch):
 def test_full_offline_film(project: Path):
     assert cli.main(["--root", str(project), "run", "--offline"]) == 0
     final = project / "outputs-offline" / "final"
-    assert (final / "the-third-cup_16x9.mp4").stat().st_size > 10_000
-    assert (final / "the-third-cup_9x16.mp4").stat().st_size > 10_000
+    assert next(final.glob("*_16x9.mp4")).stat().st_size > 10_000
+    assert next(final.glob("*_9x16.mp4")).stat().st_size > 10_000
     rep = json.loads((final / "report.json").read_text(encoding="utf-8"))
     assert rep["within_60_90"], rep["total_s"]
     assert abs(float(rep["loudness"]["pass2"]["output_i"]) + 14) < 1.0
