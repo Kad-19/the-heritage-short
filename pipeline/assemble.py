@@ -71,9 +71,9 @@ def wrap(text: str, width: int = 40) -> list[str]:
             cur = w
     if cur:
         lines.append(cur)
-    if len(lines) > 2:  # rebalance into two lines rather than three short ones
-        mid = len(words) // 2
-        lines = [" ".join(words[:mid]), " ".join(words[mid:])]
+    if len(lines) >= 2:  # two balanced lines read better than a long line and an orphan word
+        best = min(range(1, len(words)), key=lambda i: max(len(" ".join(words[:i])), len(" ".join(words[i:]))))
+        lines = [" ".join(words[:best]), " ".join(words[best:])]
     return lines
 
 

@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "title": "First Day",
-  "title_am": "የመጀመሪያው ቀን",
+  "version": 3,
+  "title": "The Taxi Driver",
+  "title_am": "የታክሲው ሹፌር",
   "language": "am-ET",
   "logline": "In an Addis Ababa Lada taxi, a passenger taps the driver on the shoulder and nearly causes a crash, because until today the driver drove a hearse.",
   "audience": "Ethiopians in Addis and in the diaspora (18-40) and their friends, watching on a phone in a TikTok, Reels or Telegram feed, who love a joke they can retell.",
@@ -97,8 +97,8 @@
       "seed": 2001,
       "min_duration_s": 5.5,
       "narration": {
-        "text": "አዲስ አበባ፣ ማለዳ። ሰማያዊና ነጭ ላዳ ታክሲዎች መንገዱን ሞልተውታል።",
-        "subtitle_en": "Addis Ababa, morning. Blue-and-white Lada taxis fill the road."
+        "text": "ሰውዬው ላዳ ታክሲ ተኮናትሮ ከቦሌ እየመጣ ነው።",
+        "subtitle_en": "A man has hired a Lada taxi and is riding in from Bole."
       }
     },
     {
@@ -115,30 +115,12 @@
       "seed": 2002,
       "min_duration_s": 5.5,
       "narration": {
-        "text": "አንድ ተሳፋሪ ከኋላ ወንበር ተቀምጦ ከተማዋን በመስኮት ይመለከታል።",
-        "subtitle_en": "A passenger sits in the back seat, watching the city through the window."
+        "text": "ኋላ ወንበር ተቀምጦ እየመጣ እያለ…",
+        "subtitle_en": "He is sitting in the back seat, on his way..."
       }
     },
     {
       "id": "s03",
-      "beat": "The strangely solemn driver",
-      "reason": "Plants the clue for the punchline: the driver is too quiet, too slow and too solemn for an Addis taxi driver, and the viewer should notice it without knowing why.",
-      "shot_size": "medium_close",
-      "characters": [
-        "driver"
-      ],
-      "image_prompt": "the driver gripping the steering wheel of the Lada with both hands, sitting stiff and upright, solemn expression, eyes fixed on the road, a small bunch of white flowers on the dashboard",
-      "motion_prompt": "he keeps perfectly still, only his eyes move, camera slowly pushes in",
-      "camera": "push_in",
-      "seed": 2003,
-      "min_duration_s": 6,
-      "narration": {
-        "text": "ሾፌሩ ዝም ብሎ፣ በጣም በቀስታና በጥንቃቄ ይነዳል።",
-        "subtitle_en": "The driver says nothing. He drives very slowly, very carefully."
-      }
-    },
-    {
-      "id": "s04",
       "beat": "He spots his friend",
       "reason": "Point-of-view shot through the window: gives the passenger a simple, innocent reason to stop the taxi.",
       "shot_size": "wide",
@@ -149,8 +131,26 @@
       "seed": 2004,
       "min_duration_s": 5,
       "narration": {
-        "text": "ድንገት ተሳፋሪው ጓደኛውን መንገድ ዳር አየው።",
-        "subtitle_en": "Suddenly, the passenger spots his friend on the pavement."
+        "text": "የሚያውቀውን ሰው መንገድ ዳር ያያል።",
+        "subtitle_en": "when he spots someone he knows by the road."
+      }
+    },
+    {
+      "id": "s04",
+      "beat": "The strangely solemn driver",
+      "reason": "Plants the clue for the punchline just before the tap: the driver is too silent, too slow and too solemn for an Addis taxi driver, with white flowers on the dashboard.",
+      "shot_size": "medium_close",
+      "characters": [
+        "driver"
+      ],
+      "image_prompt": "the driver gripping the steering wheel of the Lada with both hands, sitting stiff and upright, solemn expression, eyes fixed on the road, a small bunch of white flowers on the dashboard",
+      "motion_prompt": "he keeps perfectly still, only his eyes move, camera slowly pushes in",
+      "camera": "push_in",
+      "seed": 2003,
+      "min_duration_s": 6,
+      "narration": {
+        "text": "ታክሲውን እንዲያቆምለት ለሹፌሩ ሊነግረው ፈለገ።",
+        "subtitle_en": "He wants to tell the driver to stop the taxi for him."
       }
     },
     {
@@ -165,8 +165,8 @@
       "seed": 2005,
       "min_duration_s": 5.5,
       "narration": {
-        "text": "ሾፌሩን ትከሻው ላይ መታ አድርጎ፣ «እባክህ እዚህ አቁምልኝ» አለው።",
-        "subtitle_en": "He taps the driver on the shoulder: \"Please, stop here.\""
+        "text": "ስለዚህ ትከሻውን ነካ ያደርገዋል።",
+        "subtitle_en": "So he taps him on the shoulder."
       },
       "notes": "attempt 3. v2 swapped clothes between the two references; v3 (driver reference only) drew the driver facing camera with no hand. Now no reference, the hand is the subject. Rule: 3 attempts per shot, then accept."
     },
@@ -182,10 +182,10 @@
       "motion_prompt": "he screams and jolts backward, the cap flies up, camera shakes slightly",
       "camera": "push_in",
       "seed": 2006,
-      "min_duration_s": 4,
+      "min_duration_s": 5,
       "narration": {
-        "text": "ሾፌሩ በድንጋጤ ጮኸ!",
-        "subtitle_en": "The driver screams in sheer terror!"
+        "text": "ይሄኔ በቅጽበት ውስጥ ታክሲዋ እንዳልነበረች ሆነች። ትከሻውን የተነካው ሹፌር በድንጋጤ መጮህ ጀመረ።",
+        "subtitle_en": "In that instant, the taxi went to pieces. The driver started screaming in terror."
       }
     },
     {
@@ -200,8 +200,8 @@
       "seed": 2007,
       "min_duration_s": 6,
       "narration": {
-        "text": "ታክሲው ወዲያ ወዲህ እየተንገዳገደ መንገዱን አቋረጠ፤ በብዙ መከራም ቆመ።",
-        "subtitle_en": "The taxi swerves across the road and barely manages to stop."
+        "text": "ታክሲዋን መቆጣጠር አቅቶት፣ አንዴ ወደ ግራ ከዚያ ወደ ቀኝ ካንገላታት በኋላ፣ በከባዱ እየተነፈሰ እንደምንም የመንገዱ ጥግ ላይ አቆማት።",
+        "subtitle_en": "He lost control, swung left, then right, and gasping, somehow stopped at the roadside."
       }
     },
     {
@@ -218,8 +218,8 @@
       "seed": 2008,
       "min_duration_s": 5.5,
       "narration": {
-        "text": "ተሳፋሪው ደንግጦ፣ «ይቅርታ! ላስደነግጥህ አላሰብኩም» አለ።",
-        "subtitle_en": "Shocked, the passenger says: \"Sorry! I didn't mean to scare you.\""
+        "text": "ተሳፋሪውም ደንግጦ፣ «እንደዚህ ትደነግጣለህ ብዬ ፈጽሞ አላሰብኩም ነበር፤ እንድትቆምልኝ ፈልጌ ስለነበር ነው» አለ።",
+        "subtitle_en": "\"I never thought you'd panic like that! I only wanted you to stop.\""
       },
       "notes": "v1 prompt ('both hands raised... eyes wide and guilty, dust settling') was flagged by the Cloudflare safety filter; rephrased (FAILURES.md F11)."
     },
@@ -237,8 +237,8 @@
       "seed": 2009,
       "min_duration_s": 6,
       "narration": {
-        "text": "ሾፌሩም እየተንቀጠቀጠ፣ «ችግር የለም… ዛሬ ታክሲ የምነዳበት የመጀመሪያ ቀኔ ነው» አለ።",
-        "subtitle_en": "Still shaking, the driver says: \"It's okay... today is my first day driving a taxi.\""
+        "text": "በመጠኑ የተረጋጋው ሹፌርም፣ «ነገሩስ አንተ አይደለህም ጥፋተኛው፤ ገና ዛሬ ለመጀመሪያ ጊዜ ታክሲ ስለያዝኩ ነው የተደናገጥኩት መሰለኝ…» አለው። «ኧረ! ከዚህ በፊት ምንድነው ትሰራ የነበረው?»",
+        "subtitle_en": "\"It's not your fault. It's my first day driving a taxi.\" \"Oh! What did you do before?\""
       },
       "notes": "v2 lost the car (plain background); prompt now insists on the interior."
     },
@@ -254,8 +254,8 @@
       "seed": 2010,
       "min_duration_s": 6.5,
       "narration": {
-        "text": "«ላለፉት ሃያ ዓመታት… የሬሳ መኪና ነበር የምነዳው።»",
-        "subtitle_en": "\"For the last twenty years... I drove a hearse.\"",
+        "text": "«የቀብር አስፈጻሚ ድርጅት ውስጥ… ሬሳ በመኪና ማጓጓዝ።»",
+        "subtitle_en": "\"At a funeral home... driving the dead.\"",
         "lead_in_s": 1.2
       },
       "notes": "v2 drew a wooden cart; 'hearse' alone is ambiguous to the model, so the car is described. No character reference here, so the reference portrait cannot pull the frame into a portrait."
@@ -263,7 +263,7 @@
   ],
   "end_card": {
     "lines": [
-      "የመጀመሪያው ቀን  ·  First Day",
+      "የታክሲው ሹፌር  ·  The Taxi Driver",
       "Made with AI",
       "Voice: Gemini TTS  ·  Pictures: FLUX  ·  Score: ACE-Step 1.5",
       "A traditional joke, retold. The characters are fictional."
