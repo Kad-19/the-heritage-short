@@ -1,0 +1,12 @@
+{
+  "raw": "s06-deb06ae9ce.wav",
+  "model": "gemini-3.8-flash-tts",
+  "postproc_version": 4,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 6.56,
+    "pause_s": 0.76,
+    "expected_s": 6.8
+  },
+  "duration_s": 5.9
+}

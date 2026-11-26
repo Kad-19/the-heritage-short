@@ -85,7 +85,7 @@ under $1 (unverified). The binding limit was the Gemini TTS free tier: **10 requ
 
 - [ARCHITECTURE.md](ARCHITECTURE.md): stages, contracts, caching, failure handling
 - [DESIGN.md](DESIGN.md): audience, intent, the two user tests and what they changed
-- [EXPERIMENTS.md](EXPERIMENTS.md): 13 experiments with evidence
+- [EXPERIMENTS.md](EXPERIMENTS.md): 14 experiments with evidence
 - [FAILURES.md](FAILURES.md): what broke and what I did about it
 - [COSTS.md](COSTS.md): latency, GPU minutes, quotas
 - [ETHICS.md](ETHICS.md): consent, licences, labelling

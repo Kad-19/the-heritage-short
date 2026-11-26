@@ -1,0 +1,12 @@
+{
+  "raw": "s07-7c56ab9922.wav",
+  "model": "cache",
+  "postproc_version": 4,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 7.36,
+    "pause_s": 1.9,
+    "expected_s": 9.0
+  },
+  "duration_s": 10.01
+}

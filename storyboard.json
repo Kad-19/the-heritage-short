@@ -150,8 +150,10 @@
       "min_duration_s": 6,
       "narration": {
         "text": "ታክሲውን እንዲያቆምለት ለሹፌሩ ሊነግረው ፈለገ።",
-        "subtitle_en": "He wants to tell the driver to stop the taxi for him."
-      }
+        "subtitle_en": "He wants to tell the driver to stop the taxi for him.",
+        "style": "Tell this Amharic line slowly and very clearly, pronouncing every syllable of each word fully, like a careful storyteller"
+      },
+      "notes": "User test 1: testers said እንዲያቆምለት was pronounced weakly; line regenerated with a slower, syllable-by-syllable delivery instruction."
     },
     {
       "id": "s05",
@@ -166,9 +168,10 @@
       "min_duration_s": 5.5,
       "narration": {
         "text": "ስለዚህ ትከሻውን ነካ ያደርገዋል።",
-        "subtitle_en": "So he taps him on the shoulder."
+        "subtitle_en": "So he taps him on the shoulder.",
+        "style": "Tell this Amharic line slowly and very clearly, pronouncing every syllable of each word fully, like a careful storyteller"
       },
-      "notes": "attempt 3. v2 swapped clothes between the two references; v3 (driver reference only) drew the driver facing camera with no hand. Now no reference, the hand is the subject. Rule: 3 attempts per shot, then accept."
+      "notes": "attempt 3. v2 swapped clothes between the two references; v3 (driver reference only) drew the driver facing camera with no hand. Now no reference, the hand is the subject. Rule: 3 attempts per shot, then accept. User test 1: testers said ትከሻውን was pronounced weakly; line regenerated with a slower, syllable-by-syllable delivery instruction."
     },
     {
       "id": "s06",
@@ -185,8 +188,10 @@
       "min_duration_s": 5,
       "narration": {
         "text": "ይሄኔ በቅጽበት ውስጥ ታክሲዋ እንዳልነበረች ሆነች። ትከሻውን የተነካው ሹፌር በድንጋጤ መጮህ ጀመረ።",
-        "subtitle_en": "In that instant, the taxi went to pieces. The driver started screaming in terror."
-      }
+        "subtitle_en": "In that instant, the taxi went to pieces. The driver started screaming in terror.",
+        "style": "Tell this Amharic line clearly, pronouncing every word fully, the second sentence with sudden alarm and fast"
+      },
+      "notes": "User test 1: testers said ትከሻውን and በድንጋጤ were pronounced weakly. First fix ('slowly, syllable by syllable') made the line 15.5 s, which killed the scream; second fix asks for clear words but a fast, alarmed second sentence."
     },
     {
       "id": "s07",

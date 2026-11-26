@@ -71,6 +71,9 @@ _Status: pending._
 
 ## 4. Storyboard changes caused by the tests
 
-| change | shot | because tester said | commit |
+| change | shot | because | evidence |
 |---|---|---|---|
-| | | | |
+| Testers named the weak words: **እንዲያቆምለት**, **ትከሻውን**, **በድንጋጤ** | s04, s05, s06 | user test 1 | this file, section 2 |
+| Per-line delivery instruction "slowly and very clearly, pronouncing every syllable" added | s04, s05 | test 1: እንዲያቆምለት, ትከሻውን | `storyboard.json` → `narration.style` and `notes` on s04, s05 |
+| Same for s06, then changed to "clearly ... second sentence with sudden alarm and fast": the slow version was 15.5 s and killed the scream | s06 | test 1: ትከሻውን, በድንጋጤ, and my own timing check | s06 `notes`; narration 6.9 s → 15.5 s → 5.9 s |
+| The instruction cutter now chooses the pause by expected line length, because the longer test-1 instruction ran past the old 11 s window | all | side effect of the test-1 fix | `pipeline/narration.py`, EXPERIMENTS.md E14 |

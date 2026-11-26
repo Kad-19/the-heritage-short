@@ -106,4 +106,14 @@ Each entry: hypothesis → change → result → evidence → decision. Only rea
 - **Evidence:** runs.jsonl `status: cache_hit`.
 - **Decision:** this is the property the walkthrough demonstrates.
 
+## E14. Slower delivery to fix pronunciation (from user test 1)
+- **Hypothesis:** the testers' weak words (እንዲያቆምለት, ትከሻውን, በድንጋጤ) improve if the TTS is told to speak slowly and syllable by syllable.
+- **Change:** a per-line `narration.style` on s04, s05, s06 (3.8 Flash-Lite TTS, voice Puck); everything else unchanged.
+- **Result (measured length):** s04 3.6 → 3.8 s, s05 2.0 → 3.8 s, s06 6.9 → **15.5 s**. On s06 "slowly" stretched the whole line, including the scream.
+  A second s06 instruction ("clearly ... second sentence with sudden alarm and fast") gave 5.9 s. Also, the longer instruction moved the
+  instruction/line pause to about 11.9 s in the raw clip, past the old cutter window, so the cutter now picks the pause by expected length;
+  the 7 unchanged lines kept identical cut points (7.16, 6.70, 7.34, 7.36, 7.20, 6.72, 6.56 s).
+- **Evidence:** `outputs/narration/s04-*.json`, `s05-*.json`, `s06-*.json`; runs.jsonl narration rows of the two runs.
+- **Decision:** keep the slow style on s04 and s05, the "clear but fast" style on s06. **Whether the words now sound right is for test 2 to say**, not me.
+
 <!-- planned, not run: Wan 2.2 vs Ken Burns on the same keyframe; blind preference test. Not claimed. -->

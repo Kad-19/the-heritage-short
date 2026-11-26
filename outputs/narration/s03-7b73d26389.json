@@ -1,0 +1,12 @@
+{
+  "raw": "s03-53e2eaf677.wav",
+  "model": "cache",
+  "postproc_version": 4,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 7.34,
+    "pause_s": 1.14,
+    "expected_s": 2.5
+  },
+  "duration_s": 2.52
+}

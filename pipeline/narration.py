@@ -20,7 +20,7 @@ import numpy as np
 from .common import STAGE_VERSIONS, Ctx, ProviderError, record_cache_hit, sha, timed_call, write_json
 from . import providers
 
-POSTPROC_VERSION = 3
+POSTPROC_VERSION = 4
 SEC_PER_CHAR = 0.13  # measured on the first 11 Amharic lines: 0.12-0.14 s per character after the cut
 
 
@@ -62,23 +62,26 @@ def speech_pauses(a: np.ndarray, rate: int, thresh: float = 0.015, merge: float 
     return [(merged[i][1], merged[i + 1][0] - merged[i][1]) for i in range(len(merged) - 1)]
 
 
-def strip_spoken_instruction(pcm: bytes, rate: int, text: str = "", *, min_start: float = 4.0, max_start: float = 11.0,
+def strip_spoken_instruction(pcm: bytes, rate: int, text: str = "", *, min_start: float = 3.0,
                              min_gap: float = 0.6) -> tuple[bytes, dict]:
-    """If the audio starts with a spoken instruction, cut it at the longest pause in [min_start, max_start].
+    """If the audio starts with a spoken instruction, cut at the pause that leaves a clip closest to the
+    expected length of the line (SEC_PER_CHAR per character).
 
-    Guard: only cut when the clip is clearly longer than the line itself could be, so a model that
-    does NOT read the instruction never loses real speech at an internal pause."""
+    v1 picked the longest pause between 4 and 11 s; a longer instruction (test 1 fix, s06) ran past 11 s and
+    left the instruction's tail in the clip. Choosing by expected length handles any instruction length.
+    Guard: only cut when the clip is clearly longer than the line itself could be."""
     a = np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768.0
-    expected = SEC_PER_CHAR * len(text.replace(" ", "")) if text else 0.0
-    if text and a.size / rate < expected + 3.0:
-        return pcm, {"cut": False, "reason": f"duration {a.size / rate:.1f}s fits the line (expected ~{expected:.1f}s)"}
-    cands = [(s, g) for s, g in speech_pauses(a, rate) if min_start <= s <= max_start and g >= min_gap]
+    dur = a.size / rate
+    expected = SEC_PER_CHAR * len(text.replace(" ", "")) if text else 4.0
+    if text and dur < expected + 3.0:
+        return pcm, {"cut": False, "reason": f"duration {dur:.1f}s fits the line (expected ~{expected:.1f}s)"}
+    cands = [(s, g) for s, g in speech_pauses(a, rate) if s >= min_start and g >= min_gap and dur - (s + g) >= 1.0]
     if not cands:
         return pcm, {"cut": False}
-    s, g = max(cands, key=lambda x: x[1])
+    s, g = min(cands, key=lambda x: abs((dur - (x[0] + x[1])) - expected))
     cut = int(max(0.0, s + g - 0.08) * rate)
-    return (a[cut:] * 32768).clip(-32768, 32767).astype("<i2").tobytes(), {"cut": True, "cut_at_s": round(s + g, 2),
-                                                                            "pause_s": round(g, 2)}
+    return (a[cut:] * 32768).clip(-32768, 32767).astype("<i2").tobytes(), {
+        "cut": True, "cut_at_s": round(s + g, 2), "pause_s": round(g, 2), "expected_s": round(expected, 1)}
 
 
 def run(ctx: Ctx) -> dict[str, Path]:

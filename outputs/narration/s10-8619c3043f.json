@@ -1,0 +1,12 @@
+{
+  "raw": "s10-f57d251f18.wav",
+  "model": "cache",
+  "postproc_version": 4,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 6.56,
+    "pause_s": 0.86,
+    "expected_s": 3.9
+  },
+  "duration_s": 4.51
+}
