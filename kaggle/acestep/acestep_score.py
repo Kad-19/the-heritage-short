@@ -1,74 +1,71 @@
-# Kaggle script (GPU T4, internet on): generate 3 ACE-Step candidates for the score.
+# Kaggle script (GPU T4, internet on): generate 3 ACE-Step 1.5 candidates for the score.
 # Pushed and polled by pipeline/kaggle_job.py; outputs land in outputs/music/candidates/.
-# Tries ACE-Step 1.5 first, then the v1 package, and writes everything it tried to meta.json,
-# so a failure is still evidence.
-import json, os, subprocess, sys, time, traceback, glob, shutil
+#
+# Version 2. Version 1 failed: the Kaggle image runs Python 3.13 and ACE-Step 1.5 requires <3.13
+# (FAILURES.md F9). Here `uv sync` builds the project's own Python 3.12 environment.
+import glob, json, os, subprocess, time, traceback
 
-CAPTION = os.environ.get("CAPTION", "instrumental, gentle Ethiopian tizita-inspired ambient score, solo plucked krar lyre, "
-                         "soft bowed masinko string, warm low pad, sparse and intimate, nostalgic, slow, no vocals")
-DURATION, BPM, KEY, SEEDS = 80, 72, "C major", [4242, 4243, 4244]
 OUT = "/kaggle/working"
-meta = {"caption": CAPTION, "duration": DURATION, "bpm": BPM, "key": KEY, "seeds": SEEDS, "attempts": []}
+REPO = "/kaggle/ace15"
+meta = {"attempts": []}
+CAPTION = ("instrumental, gentle Ethiopian tizita-inspired ambient score, solo plucked krar lyre, soft bowed masinko "
+           "string, warm low pad, sparse and intimate, nostalgic, slow, no vocals")
 
-
-def sh(cmd):
+GEN = r'''
+import json, time, sys
+from acestep.handler import AceStepHandler
+from acestep.llm_inference import LLMHandler
+from acestep.inference import GenerationParams, GenerationConfig, generate_music
+m = {}
+t0 = time.time()
+dit = AceStepHandler()
+dit.initialize_service(project_root="/kaggle/ace15", config_path="acestep-v15-turbo", device="cuda")
+m["dit_load_s"] = round(time.time() - t0, 1)
+llm = LLMHandler()
+try:
     t0 = time.time()
-    p = subprocess.run(cmd, shell=True, capture_output=True, text=True)
-    meta["attempts"].append({"cmd": cmd[:200], "rc": p.returncode, "s": round(time.time() - t0, 1),
-                             "tail": (p.stdout + p.stderr)[-1500:]})
-    return p.returncode == 0
+    llm.initialize(checkpoint_dir="/kaggle/ace15/checkpoints", lm_model_path="acestep-5Hz-lm-0.6B", backend="pt", device="cuda")
+    m["lm_load_s"] = round(time.time() - t0, 1); thinking = True
+except Exception as e:
+    m["lm_error"] = str(e)[:500]; thinking = False
+params = GenerationParams(caption=sys.argv[1], lyrics="[Instrumental]", instrumental=True, bpm=72, keyscale="C Major",
+                          duration=80, inference_steps=8, shift=3.0, thinking=thinking)
+config = GenerationConfig(batch_size=3, use_random_seed=False, seeds=[4242, 4243, 4244], audio_format="wav")
+t0 = time.time()
+res = generate_music(dit, llm, params, config, save_dir="/kaggle/working")
+m["gen_s"] = round(time.time() - t0, 1)
+m["success"] = bool(res.success)
+m["error"] = getattr(res, "error", None)
+m["audios"] = [{"path": a.get("path"), "key": a.get("key"), "seed": (a.get("params") or {}).get("seed")} for a in (res.audios or [])]
+json.dump(m, open("/kaggle/working/gen_meta.json", "w"), indent=2, default=str)
+print(json.dumps(m, default=str))
+'''
 
 
-def save():
+def sh(cmd, timeout=3000):
+    t0 = time.time()
+    p = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=timeout)
+    meta["attempts"].append({"cmd": cmd[:160], "rc": p.returncode, "s": round(time.time() - t0, 1),
+                             "tail": (p.stdout + p.stderr)[-2500:]})
     json.dump(meta, open(f"{OUT}/meta.json", "w"), indent=2)
+    return p.returncode == 0
 
 
 t_all = time.time()
 try:
     sh("nvidia-smi --query-gpu=name,memory.total --format=csv")
-    done = False
-    # --- attempt 1: ACE-Step 1.5
-    if sh("git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 /kaggle/ace15 && cd /kaggle/ace15 && pip install -q -e ."):
-        readme = open("/kaggle/ace15/README.md", encoding="utf-8", errors="ignore").read()
-        meta["ace15_readme_head"] = readme[:4000]
-        for i, seed in enumerate(SEEDS):
-            for cmd in [
-                f'cd /kaggle/ace15 && python -m acestep.cli generate --caption "{CAPTION}" --lyrics "[Instrumental]" '
-                f'--duration {DURATION} --bpm {BPM} --keyscale "{KEY}" --seed {seed} --output {OUT}/cand{i+1}_seed{seed}.wav',
-                f'cd /kaggle/ace15 && python infer.py --caption "{CAPTION}" --lyrics "[Instrumental]" --duration {DURATION} '
-                f'--bpm {BPM} --seed {seed} --output {OUT}/cand{i+1}_seed{seed}.wav',
-            ]:
-                t0 = time.time()
-                if sh(cmd) and glob.glob(f"{OUT}/cand{i+1}_*"):
-                    meta.setdefault("gen_seconds", []).append(round(time.time() - t0, 1))
-                    done = True
-                    break
-            save()
-    # --- attempt 2: ACE-Step v1 python API (known interface)
-    if not done and sh("pip install -q git+https://github.com/ace-step/ACE-Step.git"):
-        sys.path.insert(0, "")
-        from acestep.pipeline_ace_step import ACEStepPipeline
-        t0 = time.time()
-        pipe = ACEStepPipeline(checkpoint_dir="/kaggle/ckpt", dtype="float16", torch_compile=False, cpu_offload=False)
-        meta["v1_load_seconds"] = round(time.time() - t0, 1)
-        for i, seed in enumerate(SEEDS):
-            t0 = time.time()
-            pipe(format="wav", audio_duration=DURATION, prompt=CAPTION, lyrics="[instrumental]", infer_step=60,
-                 guidance_scale=15, scheduler_type="euler", cfg_type="apg", omega_scale=10, manual_seeds=[seed],
-                 guidance_interval=0.5, guidance_interval_decay=0.0, min_guidance_scale=3, use_erg_tag=True,
-                 use_erg_lyric=False, use_erg_diffusion=True, oss_steps=[], guidance_scale_text=0.0,
-                 guidance_scale_lyric=0.0, save_path=f"{OUT}/cand{i+1}_seed{seed}.wav")
-            meta.setdefault("gen_seconds", []).append(round(time.time() - t0, 1))
-            meta["model"] = "ACE-Step v1 (3.5B)"
-            save()
-        done = True
-    meta["ok"] = done
+    ok = sh(f"pip install -q uv && git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 {REPO}")
+    ok = ok and sh(f"cd {REPO} && uv sync 2>&1 | tail -20")
+    open(f"{REPO}/gen_heritage.py", "w").write(GEN)
+    ok = ok and sh(f'cd {REPO} && uv run python gen_heritage.py "{CAPTION}" 2>&1 | tail -60')
+    # rename outputs so the pipeline can pick one by name
+    for i, p in enumerate(sorted(glob.glob(f"{OUT}/*.wav"))):
+        os.rename(p, f"{OUT}/acestep_cand{i + 1}.wav")
+    meta["ok"] = ok
 except Exception:
     meta["ok"] = False
     meta["error"] = traceback.format_exc()[-3000:]
 meta["total_seconds"] = round(time.time() - t_all, 1)
-meta["files"] = sorted(os.path.basename(p) for p in glob.glob(f"{OUT}/cand*"))
-save()
-for d in ["/kaggle/ace15", "/kaggle/ckpt"]:
-    shutil.rmtree(d, ignore_errors=True)
-print(json.dumps({k: meta[k] for k in ("ok", "files", "total_seconds")}))
+meta["files"] = sorted(os.path.basename(p) for p in glob.glob(f"{OUT}/*.wav"))
+json.dump(meta, open(f"{OUT}/meta.json", "w"), indent=2)
+print(json.dumps({k: meta.get(k) for k in ("ok", "files", "total_seconds")}))

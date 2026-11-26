@@ -1,0 +1,14 @@
+{
+  "A_long_instruction_newline": {
+    "status": 429
+  },
+  "B_short_say_colon": {
+    "status": 429
+  },
+  "C_system_instruction": {
+    "status": 429
+  },
+  "D_text_only": {
+    "status": 429
+  }
+}
