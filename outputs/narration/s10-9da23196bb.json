@@ -1,0 +1,10 @@
+{
+  "raw": "s10-eeb9647e13.wav",
+  "model": "gemini-3.8-flash-lite-tts",
+  "postproc_version": 2,
+  "strip_instruction": {
+    "cut": false,
+    "reason": "duration 6.6s fits the line (expected ~3.6s)"
+  },
+  "duration_s": 6.58
+}

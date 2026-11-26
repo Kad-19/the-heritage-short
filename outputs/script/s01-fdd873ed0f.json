@@ -1,0 +1,9 @@
+{
+  "back_translation": "Addis Ababa, morning. Blue and white Lada taxis have filled the road.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "Addis Ababa, morning. Blue-and-white Lada taxis fill the road.",
+  "text": "አዲስ አበባ፣ ማለዳ። ሰማያዊና ነጭ ላዳ ታክሲዎች መንገዱን ሞልተውታል።",
+  "est_seconds_at_2_3_wps": 3.9
+}

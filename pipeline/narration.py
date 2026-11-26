@@ -20,7 +20,7 @@ import numpy as np
 from .common import STAGE_VERSIONS, Ctx, ProviderError, record_cache_hit, sha, timed_call, write_json
 from . import providers
 
-POSTPROC_VERSION = 2
+POSTPROC_VERSION = 3
 SEC_PER_CHAR = 0.13  # measured on the first 11 Amharic lines: 0.12-0.14 s per character after the cut
 
 
@@ -63,7 +63,7 @@ def speech_pauses(a: np.ndarray, rate: int, thresh: float = 0.015, merge: float 
 
 
 def strip_spoken_instruction(pcm: bytes, rate: int, text: str = "", *, min_start: float = 4.0, max_start: float = 11.0,
-                             min_gap: float = 0.9) -> tuple[bytes, dict]:
+                             min_gap: float = 0.6) -> tuple[bytes, dict]:
     """If the audio starts with a spoken instruction, cut it at the longest pause in [min_start, max_start].
 
     Guard: only cut when the clip is clearly longer than the line itself could be, so a model that

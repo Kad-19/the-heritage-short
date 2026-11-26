@@ -1,0 +1,135 @@
+{
+  "run_id": "20261126T201431-5c071f",
+  "mode": "live",
+  "radio": true,
+  "total_s": 69.331,
+  "within_60_90": true,
+  "music": {
+    "model": "procedural",
+    "file": "outputs/music/score-procedural-9ebc0e95ec.wav"
+  },
+  "loudness": {
+    "pass1_input": {
+      "input_i": "-19.88",
+      "input_tp": "-4.28",
+      "input_lra": "7.60",
+      "input_thresh": "-31.01",
+      "output_i": "-14.53",
+      "output_tp": "-1.00",
+      "output_lra": "5.30",
+      "output_thresh": "-25.46",
+      "normalization_type": "dynamic",
+      "target_offset": "0.53"
+    },
+    "pass2": {
+      "input_i": "-19.88",
+      "input_tp": "-4.28",
+      "input_lra": "7.60",
+      "input_thresh": "-31.01",
+      "output_i": "-14.14",
+      "output_tp": "-1.00",
+      "output_lra": "5.00",
+      "output_thresh": "-25.08",
+      "normalization_type": "dynamic",
+      "target_offset": "0.14"
+    },
+    "music_gain_db": -9,
+    "duck": "threshold=0.02:ratio=6:attack=300:release=1500:makeup=1"
+  },
+  "outputs": {
+    "16x9": "outputs/final/radio_cut.mp4"
+  },
+  "timeline": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "dur": 6.581,
+      "lead": 0.5,
+      "narr_dur": 5.181,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s02",
+      "start": 6.581,
+      "dur": 7.775,
+      "lead": 0.5,
+      "narr_dur": 6.375,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s03",
+      "start": 14.356,
+      "dur": 6,
+      "lead": 0.5,
+      "narr_dur": 4.334,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s04",
+      "start": 20.356,
+      "dur": 5,
+      "lead": 0.5,
+      "narr_dur": 2.856,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s05",
+      "start": 25.356,
+      "dur": 5.869,
+      "lead": 0.5,
+      "narr_dur": 4.469,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s06",
+      "start": 31.225,
+      "dur": 4,
+      "lead": 0.5,
+      "narr_dur": 1.696,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s07",
+      "start": 35.225,
+      "dur": 7.312,
+      "lead": 0.5,
+      "narr_dur": 5.912,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s08",
+      "start": 42.537,
+      "dur": 6.508,
+      "lead": 0.5,
+      "narr_dur": 5.108,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s09",
+      "start": 49.045,
+      "dur": 8.104,
+      "lead": 0.5,
+      "narr_dur": 6.704,
+      "source": "black",
+      "keyframe": null
+    },
+    {
+      "id": "s10",
+      "start": 57.149,
+      "dur": 8.682,
+      "lead": 1.2,
+      "narr_dur": 6.582,
+      "source": "black",
+      "keyframe": null
+    }
+  ],
+  "assembly_latency_s": 21.38
+}

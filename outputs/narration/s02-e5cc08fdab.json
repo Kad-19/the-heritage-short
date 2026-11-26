@@ -1,0 +1,10 @@
+{
+  "raw": "s02-3180e1f4b0.wav",
+  "model": "gemini-3.8-flash-lite-tts",
+  "postproc_version": 2,
+  "strip_instruction": {
+    "cut": false,
+    "reason": "duration 6.4s fits the line (expected ~4.5s)"
+  },
+  "duration_s": 6.38
+}

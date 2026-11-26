@@ -1,0 +1,9 @@
+{
+  "back_translation": "Startled, the passenger said, 'Sorry! I didn't intend to scare you.'",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "Shocked, the passenger says: \"Sorry! I didn't mean to scare you.\"",
+  "text": "ተሳፋሪው ደንግጦ፣ «ይቅርታ! ላስደነግጥህ አላሰብኩም» አለ።",
+  "est_seconds_at_2_3_wps": 4.8
+}

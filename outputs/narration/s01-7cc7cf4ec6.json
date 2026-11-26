@@ -1,0 +1,11 @@
+{
+  "raw": "s01-18b3d5ce12.wav",
+  "model": "cache",
+  "postproc_version": 3,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 6.18,
+    "pause_s": 0.88
+  },
+  "duration_s": 5.18
+}

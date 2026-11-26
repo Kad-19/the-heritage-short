@@ -1,0 +1,9 @@
+{
+  "back_translation": "The driver shouted in shock!",
+  "meaning_match": "close",
+  "issues": "The intended subtitle uses 'screams' instead of 'shouted' and 'sheer terror' instead of 'shock', but the meaning is well preserved.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "The driver screams in sheer terror!",
+  "text": "ሾፌሩ በድንጋጤ ጮኸ!",
+  "est_seconds_at_2_3_wps": 2.6
+}

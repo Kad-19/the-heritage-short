@@ -1,0 +1,9 @@
+{
+  "back_translation": "He tapped the driver on the shoulder and said to him, 'Please stop for me here.'",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "He taps the driver on the shoulder: \"Please, stop here.\"",
+  "text": "ሾፌሩን ትከሻው ላይ መታ አድርጎ፣ «እባክህ እዚህ አቁምልኝ» አለው።",
+  "est_seconds_at_2_3_wps": 4.3
+}

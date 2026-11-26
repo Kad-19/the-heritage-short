@@ -1,0 +1,9 @@
+{
+  "back_translation": "The taxi, swaying back and forth, crossed the road and stopped with great difficulty.",
+  "meaning_match": "close",
+  "issues": "The narration includes details about swaying back and forth ('ወዲያ ወዲህ እየተንገዳገደ') and stopping with great difficulty ('በብዙ መከራም ቆመ') which are simplified or omitted in the subtitle's 'barely manages to stop'.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "The taxi swerves across the road and barely manages to stop.",
+  "text": "ታክሲው ወዲያ ወዲህ እየተንገዳገደ መንገዱን አቋረጠ፤ በብዙ መከራም ቆመ።",
+  "est_seconds_at_2_3_wps": 4.8
+}

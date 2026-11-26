@@ -2,14 +2,13 @@
 
 | shot | match | back-translation | issues |
 |---|---|---|---|
-| s01 | same | Every morning, before the sun rose, my grandmother used to kindle a fire. |  |
-| s02 | same | She used to wash the green coffee slowly; it was as if she was counting them one by one. |  |
-| s03 | same | When the coffee turned dark and shone, its aroma would leave the house ahead of her. |  |
-| s04 | close | That was her scented call. Neighbours would come without being called. | "ማዓዛ ጥሪዋ" literally means "her scented call" or "her fragrance's call", so translating it strictly as "That smell was her invitation" is a slight interpretation, though contextually understandable. |
-| s05 | same | The first cup, abol, was for conversation/gossip. |  |
-| s06 | same | The second, tona, was for listening. |  |
-| s07 | close | Third, bereka, was a blessing. Nobody used to leave before the blessing. | The subtitle interprets 'bereka' as 'the third cup' (contextual adaptation of the coffee ceremony), which is not literally in the Amharic text. Also, 'ምርቃት' means blessing, so the literal translation repeats 'blessing' rather than substituting 'third cup'. |
-| s08 | same | Now I live far away; in a city where no one knocks on the door. |  |
-| s09 | close | But one morning I washed the coffee, and I lit the fire. | "ቡናውን" literally translates to "the coffee" rather than "the beans", though in the context of coffee preparation, washing the coffee usually implies washing the coffee cherries/beans. |
-| s10 | close | The aroma went out to the hallway. Then someone knocked on the door. | The subtitle omitted the translation for 'በሩን' (the door) and 'አንኳኳ' (knocked, though 'knock' is implied in 'knocked'). However, the meaning is well understood. |
-| s11 | same | Oh grandmother, I poured the third cup. |  |
+| s01 | same | Addis Ababa, morning. Blue and white Lada taxis have filled the road. |  |
+| s02 | same | A passenger sitting on the back seat looks at the city through the window. |  |
+| s03 | close | The driver, being quiet, drives very slowly and carefully. | The intended subtitle adds 'The driver says nothing' which introduces speech that isn't in the Amharic ('ዝም ብሎ' means quietly or just doing something without a fuss, not necessarily not speaking), and duplicates 'very' for caution. |
+| s04 | same | Suddenly the passenger saw his friend by the roadside. |  |
+| s05 | same | He tapped the driver on the shoulder and said to him, 'Please stop for me here.' |  |
+| s06 | close | The driver shouted in shock! | The intended subtitle uses 'screams' instead of 'shouted' and 'sheer terror' instead of 'shock', but the meaning is well preserved. |
+| s07 | close | The taxi, swaying back and forth, crossed the road and stopped with great difficulty. | The narration includes details about swaying back and forth ('ወዲያ ወዲህ እየተንገዳገደ') and stopping with great difficulty ('በብዙ መከራም ቆመ') which are simplified or omitted in the subtitle's 'barely manages to stop'. |
+| s08 | same | Startled, the passenger said, 'Sorry! I didn't intend to scare you.' |  |
+| s09 | same | And the driver, trembling, said, "No problem... today is my first day driving a taxi." |  |
+| s10 | same | «For the past twenty years... I used to drive a hearse.» |  |

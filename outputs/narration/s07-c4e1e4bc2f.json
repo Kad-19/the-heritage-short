@@ -1,0 +1,11 @@
+{
+  "raw": "s07-d3c4058acf.wav",
+  "model": "cache",
+  "postproc_version": 3,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 6.76,
+    "pause_s": 1.04
+  },
+  "duration_s": 5.91
+}

@@ -1,0 +1,10 @@
+{
+  "raw": "s02-3180e1f4b0.wav",
+  "model": "cache",
+  "postproc_version": 3,
+  "strip_instruction": {
+    "cut": false,
+    "reason": "duration 6.4s fits the line (expected ~4.5s)"
+  },
+  "duration_s": 6.38
+}

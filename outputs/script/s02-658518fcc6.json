@@ -1,0 +1,9 @@
+{
+  "back_translation": "A passenger sitting on the back seat looks at the city through the window.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "A passenger sits in the back seat, watching the city through the window.",
+  "text": "አንድ ተሳፋሪ ከኋላ ወንበር ተቀምጦ ከተማዋን በመስኮት ይመለከታል።",
+  "est_seconds_at_2_3_wps": 5.7
+}

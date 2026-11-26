@@ -1,0 +1,9 @@
+{
+  "back_translation": "And the driver, trembling, said, \"No problem... today is my first day driving a taxi.\"",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "Still shaking, the driver says: \"It's okay... today is my first day driving a taxi.\"",
+  "text": "ሾፌሩም እየተንቀጠቀጠ፣ «ችግር የለም… ዛሬ ታክሲ የምነዳበት የመጀመሪያ ቀኔ ነው» አለ።",
+  "est_seconds_at_2_3_wps": 6.5
+}

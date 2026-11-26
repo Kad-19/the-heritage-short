@@ -1,0 +1,9 @@
+{
+  "back_translation": "Suddenly the passenger saw his friend by the roadside.",
+  "meaning_match": "same",
+  "issues": "",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "Suddenly, the passenger spots his friend on the pavement.",
+  "text": "ድንገት ተሳፋሪው ጓደኛውን መንገድ ዳር አየው።",
+  "est_seconds_at_2_3_wps": 3.9
+}

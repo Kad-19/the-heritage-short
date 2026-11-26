@@ -1,0 +1,11 @@
+{
+  "raw": "s08-d0e3871fd0.wav",
+  "model": "cache",
+  "postproc_version": 3,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 6.86,
+    "pause_s": 1.02
+  },
+  "duration_s": 5.11
+}

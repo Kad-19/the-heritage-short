@@ -1,0 +1,11 @@
+{
+  "raw": "s05-faab501d68.wav",
+  "model": "cache",
+  "postproc_version": 3,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 7.06,
+    "pause_s": 1.16
+  },
+  "duration_s": 4.47
+}

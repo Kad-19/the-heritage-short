@@ -1,0 +1,11 @@
+{
+  "raw": "s04-a708864316.wav",
+  "model": "cache",
+  "postproc_version": 3,
+  "strip_instruction": {
+    "cut": true,
+    "cut_at_s": 7.16,
+    "pause_s": 1.12
+  },
+  "duration_s": 2.86
+}

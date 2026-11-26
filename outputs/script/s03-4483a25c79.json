@@ -1,0 +1,9 @@
+{
+  "back_translation": "The driver, being quiet, drives very slowly and carefully.",
+  "meaning_match": "close",
+  "issues": "The intended subtitle adds 'The driver says nothing' which introduces speech that isn't in the Amharic ('ዝም ብሎ' means quietly or just doing something without a fuss, not necessarily not speaking), and duplicates 'very' for caution.",
+  "model": "gemini-3.5-flash-lite",
+  "subtitle_en": "The driver says nothing. He drives very slowly, very carefully.",
+  "text": "ሾፌሩ ዝም ብሎ፣ በጣም በቀስታና በጥንቃቄ ይነዳል።",
+  "est_seconds_at_2_3_wps": 4.3
+}
