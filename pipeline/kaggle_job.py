@@ -45,6 +45,14 @@ def run(name: str, wait: bool = True, timeout_min: int = 110, push: bool = True)
     work = REPO_ROOT / "outputs" / "kaggle" / "work" / name
     shutil.rmtree(work, ignore_errors=True)
     shutil.copytree(REPO_ROOT / job["dir"], work)
+    if name == "acestep":  # Kaggle script kernels upload one file, so the storyboard's music block is baked in
+        sb = json.loads((REPO_ROOT / "storyboard.json").read_text(encoding="utf-8"))
+        m = sb["music"]
+        code = work / job["code"]
+        txt = code.read_text(encoding="utf-8")
+        txt = txt.replace("__CAPTION__", m["caption"].replace('"', "'")).replace("__BPM__", str(m["bpm"]))
+        txt = txt.replace("__KEY__", m["key"]).replace("__SEED__", str(m["seed"]))
+        code.write_text(txt, encoding="utf-8")
     kid = f"{user}/{job['slug']}"
     (work / "kernel-metadata.json").write_text(json.dumps({
         "id": kid, "title": job["slug"], "code_file": job["code"], "language": "python", "kernel_type": "script",

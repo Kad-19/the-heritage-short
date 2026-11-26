@@ -1,291 +1,227 @@
 {
-  "version": 1,
-  "title": "The Third Cup",
-  "title_am": "ሦስተኛው ሲኒ",
+  "version": 2,
+  "title": "First Day",
+  "title_am": "የመጀመሪያው ቀን",
   "language": "am-ET",
-  "logline": "A young woman far from home remembers how her grandmother's morning coffee called the whole village together, and brews it herself in a city where nobody knocks.",
-  "audience": "Young Ethiopians in the diaspora (18-35) and their friends, watching on a phone in a TikTok, Reels or WhatsApp feed.",
-  "style_block": "warm hand-painted gouache illustration, visible brush texture, soft film grain, golden morning light, earthy palette of ochre, umber, sage green and cream, gentle nostalgic mood, subject centred in frame, no text, no letters, no watermark",
-  "negative_style": "photorealistic, text, letters, logo, extra fingers, distorted face",
+  "logline": "In an Addis Ababa Lada taxi, a passenger taps the driver on the shoulder and nearly causes a crash, because until today the driver drove a hearse.",
+  "audience": "Ethiopians in Addis and in the diaspora (18-40) and their friends, watching on a phone in a TikTok, Reels or Telegram feed, who love a joke they can retell.",
+  "style_block": "warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "negative_style": "photorealistic, text, letters, logo, licence plate text, extra fingers, distorted face",
   "characters": [
     {
-      "id": "grandmother",
-      "description": "an elderly Ethiopian woman in her late seventies from rural Wollo, warm deep-brown skin, kind deep-set eyes, fine wrinkles, grey hair under a white cotton headscarf, wearing a white netela shawl with a thin woven border in green and gold over a long white cotton dress, small and slender",
+      "id": "passenger",
+      "description": "a cheerful Ethiopian man in his early thirties, short black hair, neat short beard, bright friendly eyes, wearing a green jacket over a white shirt",
       "real_person": false,
-      "seed": 7701
+      "seed": 8801
     },
     {
-      "id": "grandchild",
-      "description": "a young Ethiopian woman in her mid-twenties, warm brown skin, short natural black hair, small gold stud earrings, wearing a mustard-yellow knit sweater, thoughtful gentle expression",
+      "id": "driver",
+      "description": "a thin, very serious Ethiopian man in his late fifties, grey moustache, deep-set solemn eyes, wearing a dark flat cap and a brown wool cardigan over a black shirt, sitting stiff and upright",
       "real_person": false,
-      "seed": 7702
+      "seed": 8802
     }
   ],
   "models": {
-    "text": {
-      "models": [
-        "gemini-3.5-flash-lite",
-        "gemini-3.8-flash",
-        "gemini-3.1-flash-lite"
-      ]
-    },
+    "text": {"models": ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite"]},
     "tts": {
-      "models": [
-        "gemini-3.8-flash-tts",
-        "gemini-3.8-flash-lite-tts",
-        "gemini-2.5-flash-preview-tts"
-      ],
-      "voice": "Sulafat",
-      "style": "Read this Amharic line in a warm, slow, gentle voice, like a young woman quietly remembering her grandmother"
+      "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"],
+      "voice": "Puck",
+      "style": "Tell this Amharic line like a warm, playful storyteller sharing a funny story with friends over coffee"
     },
     "image": {
-      "models": [
-        "@cf/black-forest-labs/flux-2-klein-4b",
-        "@cf/black-forest-labs/flux-1-schnell"
-      ],
+      "models": ["@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"],
       "steps": 4,
       "size": 1024
     },
-    "video": {
-      "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
-      "resolution": "480p",
-      "frames": 81,
-      "steps": 30
-    }
+    "video": {"model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers", "resolution": "480p", "frames": 81, "steps": 30}
   },
   "music": {
     "provider": "auto",
-    "caption": "instrumental, gentle Ethiopian tizita-inspired ambient score, solo plucked krar lyre, soft bowed masinko string, warm low pad, sparse and intimate, nostalgic, slow, no vocals",
-    "bpm": 72,
-    "key": "C major",
-    "seed": 4242,
-    "chosen_candidate": "acestep_cand3.wav",
-    "music_gain_db": -8,
+    "caption": "instrumental, playful Ethio-jazz groove, vibraphone melody, walking upright bass, brushed drums, washint flute, cheeky and warm, light comedy, medium tempo, no vocals",
+    "bpm": 96,
+    "key": "A minor",
+    "seed": 5151,
+    "chosen_candidate": null,
+    "music_gain_db": -9,
     "cues": [
-      {
-        "at_shot": "s01",
-        "intent": "a lone krar pluck in the dark before dawn: quiet, patient"
-      },
-      {
-        "at_shot": "s04",
-        "intent": "warmth enters as the neighbours arrive: a soft pad underneath"
-      },
-      {
-        "at_shot": "s08",
-        "intent": "thin out to almost nothing: distance and loneliness"
-      },
-      {
-        "at_shot": "s09",
-        "intent": "the opening theme returns as she lights the fire"
-      },
-      {
-        "at_shot": "s11",
-        "intent": "resolve gently on the home note and fade under the end card"
-      }
+      {"at_shot": "s01", "intent": "a light, bouncy groove: a normal sunny morning in Addis"},
+      {"at_shot": "s04", "intent": "a little lift as the passenger spots his friend"},
+      {"at_shot": "s06", "intent": "the scream: music thins right down so the panic lands"},
+      {"at_shot": "s08", "intent": "awkward, gentle return of the groove"},
+      {"at_shot": "s10", "intent": "near silence for the punchline, then the groove comes back under the end card"}
     ]
   },
   "shots": [
     {
       "id": "s01",
-      "beat": "Before dawn, the fire is lit",
-      "reason": "Establishing shot: tells the viewer where and when we are (a village in Wollo before sunrise) and starts the morning ritual that the whole film repeats.",
+      "beat": "A normal morning in Addis",
+      "reason": "Establishing shot: tells the viewer where we are (a busy Addis street) and shows the famous blue-and-white Lada taxis that make the joke local.",
       "shot_size": "extreme_wide",
       "characters": [],
-      "image_prompt": "a small round thatched tukul house in the green highlands of Wollo, Ethiopia, before sunrise, deep blue sky turning pink at the horizon, a thin line of wood smoke rising from the roof, eucalyptus trees, mist in the valley",
-      "motion_prompt": "smoke rises slowly from the roof, mist drifts across the valley, camera slowly pushes in",
+      "image_prompt": "a busy street in Addis Ababa on a sunny morning, several classic blue-and-white Lada taxis in traffic, jacaranda trees with purple flowers, people on the pavements, hills in the distance",
+      "motion_prompt": "taxis move slowly along the road, leaves sway, camera slowly pushes in",
       "camera": "push_in",
-      "seed": 1001,
-      "min_duration_s": 6,
+      "seed": 2001,
+      "min_duration_s": 5.5,
       "narration": {
-        "text": "በየማለዳው፣ ፀሐይ ሳትወጣ፣ አያቴ እሳት ታቀጣጥል ነበር።",
-        "subtitle_en": "Every morning, before the sun rose, my grandmother lit the fire."
+        "text": "አዲስ አበባ፣ ማለዳ። ሰማያዊና ነጭ ላዳ ታክሲዎች መንገዱን ሞልተውታል።",
+        "subtitle_en": "Addis Ababa, morning. Blue-and-white Lada taxis fill the road."
       }
     },
     {
       "id": "s02",
-      "beat": "Washing the green beans",
-      "reason": "Insert on her hands: introduces the grandmother through her care and patience before we see her face, and shows the first step of the ceremony.",
-      "shot_size": "insert",
-      "characters": [
-        "grandmother"
-      ],
-      "image_prompt": "close-up of the grandmother's wrinkled hands washing raw green coffee beans in a small clay bowl of water, sitting on a low stool inside a dim tukul, firelight on her hands and the edge of her white netela",
-      "motion_prompt": "her hands gently turn the beans in the water, ripples spread, firelight flickers, camera static",
+      "beat": "Meet the passenger",
+      "reason": "Medium shot of the passenger relaxed in the back seat: the audience needs to like him and see that he means no harm.",
+      "shot_size": "medium",
+      "characters": ["passenger"],
+      "image_prompt": "inside an old blue-and-white Lada taxi, the passenger sitting relaxed in the back seat, looking out of the side window at the sunny city, worn seat covers, a small rosary hanging from the mirror",
+      "motion_prompt": "the city passes outside the window, he smiles slightly, camera static",
       "camera": "static",
-      "seed": 1002,
-      "min_duration_s": 6,
+      "seed": 2002,
+      "min_duration_s": 5.5,
       "narration": {
-        "text": "አረንጓዴውን ቡና ቀስ ብላ ታጥብ ነበር፤ አንድ በአንድ የምትቆጥረው ይመስል።",
-        "subtitle_en": "She washed the green beans slowly, as if counting them one by one."
+        "text": "አንድ ተሳፋሪ ከኋላ ወንበር ተቀምጦ ከተማዋን በመስኮት ይመለከታል።",
+        "subtitle_en": "A passenger sits in the back seat, watching the city through the window."
       }
     },
     {
       "id": "s03",
-      "beat": "The roast and the smell",
-      "reason": "The smell is the hero of the story: this close shot of smoke curling up from the black, shining beans makes the invisible invitation visible.",
-      "shot_size": "close",
-      "characters": [
-        "grandmother"
-      ],
-      "image_prompt": "coffee beans roasting dark and glossy in a flat iron pan over glowing charcoal, fragrant smoke curling upward, the grandmother's hand stirring with a small metal rod, warm orange glow",
-      "motion_prompt": "smoke curls upward and drifts out of frame, the beans are stirred, camera slowly tilts up following the smoke",
-      "camera": "tilt_up",
-      "seed": 1003,
+      "beat": "The strangely solemn driver",
+      "reason": "Plants the clue for the punchline: the driver is too quiet, too slow and too solemn for an Addis taxi driver, and the viewer should notice it without knowing why.",
+      "shot_size": "medium_close",
+      "characters": ["driver"],
+      "image_prompt": "the driver gripping the steering wheel of the Lada with both hands, sitting stiff and upright, solemn expression, eyes fixed on the road, a small bunch of white flowers on the dashboard",
+      "motion_prompt": "he keeps perfectly still, only his eyes move, camera slowly pushes in",
+      "camera": "push_in",
+      "seed": 2003,
       "min_duration_s": 6,
       "narration": {
-        "text": "ቡናው ጠቁሮ ሲያብረቀርቅ፣ መዓዛው ከእሷ ቀድሞ ከቤት ይወጣ ነበር።",
-        "subtitle_en": "When the beans turned black and shone, the smell left the house before she did."
+        "text": "ሾፌሩ ዝም ብሎ፣ በጣም በቀስታና በጥንቃቄ ይነዳል።",
+        "subtitle_en": "The driver says nothing. He drives very slowly, very carefully."
       }
     },
     {
       "id": "s04",
-      "beat": "Neighbours come uncalled",
-      "reason": "Wide shot of the community: shows what the smell does (it gathers people) and sets up the contrast with the lonely city later.",
+      "beat": "He spots his friend",
+      "reason": "Point-of-view shot through the window: gives the passenger a simple, innocent reason to stop the taxi.",
       "shot_size": "wide",
       "characters": [],
-      "image_prompt": "three village neighbours wrapped in white shawls walking up a narrow dirt path toward a thatched tukul at sunrise, one carrying a small child, long morning shadows, smoke drifting from the house",
-      "motion_prompt": "the neighbours walk slowly up the path toward the house, camera pans gently right with them",
+      "image_prompt": "view through a taxi side window of a friendly man in a blue shirt waving from the pavement of an Addis Ababa street, small shops and a coffee stand behind him",
+      "motion_prompt": "the friend waves, the street slides past, camera pans gently right",
       "camera": "pan_right",
-      "seed": 1004,
-      "min_duration_s": 6,
+      "seed": 2004,
+      "min_duration_s": 5,
       "narration": {
-        "text": "ያ መዓዛ ጥሪዋ ነበር። ጎረቤቶች ሳይጠሩ ይመጡ ነበር።",
-        "subtitle_en": "That smell was her invitation. The neighbours came without being called."
+        "text": "ድንገት ተሳፋሪው ጓደኛውን መንገድ ዳር አየው።",
+        "subtitle_en": "Suddenly, the passenger spots his friend on the pavement."
       }
     },
     {
       "id": "s05",
-      "beat": "Abol: the first cup",
-      "reason": "Names the first of the three rounds; the pour from the jebena is the most recognisable image of the ceremony for an Ethiopian viewer.",
-      "shot_size": "close",
-      "characters": [
-        "grandmother"
-      ],
-      "image_prompt": "a black clay jebena coffee pot pouring a thin stream of dark coffee into small white handleless sini cups on a wooden tray, fresh green grass scattered on the floor, frankincense smoke from a small clay burner, the grandmother's hand holding the jebena",
-      "motion_prompt": "coffee pours in a thin stream into the cup, incense smoke drifts, camera static",
+      "beat": "The tap on the shoulder",
+      "reason": "Insert on the hand touching the shoulder: the whole joke turns on this tiny gesture, so it gets its own close shot just before the explosion.",
+      "shot_size": "insert",
+      "characters": ["passenger", "driver"],
+      "image_prompt": "close-up from behind the driver's seat: the passenger's hand gently tapping the driver's shoulder on his brown cardigan, the driver's flat cap and the windscreen beyond",
+      "motion_prompt": "the hand taps the shoulder twice, camera static",
       "camera": "static",
-      "seed": 1005,
+      "seed": 2005,
       "min_duration_s": 5.5,
       "narration": {
-        "text": "የመጀመሪያው ሲኒ፣ አቦል፣ ለወሬ ነበር።",
-        "subtitle_en": "The first cup, abol, was for talking."
+        "text": "ሾፌሩን ትከሻው ላይ መታ አድርጎ፣ «እባክህ እዚህ አቁምልኝ» አለው።",
+        "subtitle_en": "He taps the driver on the shoulder: \"Please, stop here.\""
       }
     },
     {
       "id": "s06",
-      "beat": "Tona: the second cup",
-      "reason": "Medium shot of the grandmother among neighbours: we finally see her face and her role, the one who listens.",
-      "shot_size": "medium",
-      "characters": [
-        "grandmother"
-      ],
-      "image_prompt": "inside a warm tukul, the grandmother sitting on a low stool behind the coffee tray, smiling softly and listening while two neighbour women laugh, morning light through the doorway, small cups in their hands",
-      "motion_prompt": "the women laugh gently, the grandmother nods, camera slowly pushes in toward her",
+      "beat": "The scream",
+      "reason": "Close-up for the comic shock: the driver's face in pure terror is the biggest laugh before the punchline and must fill the frame.",
+      "shot_size": "close",
+      "characters": ["driver"],
+      "image_prompt": "extreme comic close-up of the driver screaming in sheer terror, eyes wide, mouth open, flat cap jumping off his head, hands thrown up from the steering wheel",
+      "motion_prompt": "he screams and jolts backward, the cap flies up, camera shakes slightly",
       "camera": "push_in",
-      "seed": 1006,
-      "min_duration_s": 5.5,
+      "seed": 2006,
+      "min_duration_s": 4,
       "narration": {
-        "text": "ሁለተኛው፣ ቶና፣ ለማዳመጥ ነበር።",
-        "subtitle_en": "The second, tona, was for listening."
+        "text": "ሾፌሩ በድንጋጤ ጮኸ!",
+        "subtitle_en": "The driver screams in sheer terror!"
       }
     },
     {
       "id": "s07",
-      "beat": "Bereka: the blessing",
-      "reason": "Close-up for feeling: the third cup is the emotional centre of the film, so we hold on her face as she blesses the room.",
-      "shot_size": "medium_close",
-      "characters": [
-        "grandmother"
-      ],
-      "image_prompt": "portrait of the grandmother holding a small white coffee cup near her chest, eyes half closed in a quiet blessing, golden sunrise light on her face, soft smoke in the background",
-      "motion_prompt": "she closes her eyes slowly and smiles, smoke drifts behind her, camera very slowly pushes in",
-      "camera": "push_in",
-      "seed": 1007,
-      "min_duration_s": 7,
+      "beat": "The swerve",
+      "reason": "Wide shot of the chaos: shows the size of the overreaction on the street, which makes the calm explanation afterwards funnier.",
+      "shot_size": "wide",
+      "characters": [],
+      "image_prompt": "a blue-and-white Lada taxi swerving wildly across an Addis Ababa road, tyres smoking, a man on the pavement jumping back, a donkey cart and a minibus braking, dust in the air",
+      "motion_prompt": "the taxi swerves across the road and skids to a stop, dust rises, camera pans left with the car",
+      "camera": "pan_left",
+      "seed": 2007,
+      "min_duration_s": 6,
       "narration": {
-        "text": "ሦስተኛው፣ በረካ፣ ምርቃት ነበር። ማንም ከበረካ በፊት አይሄድም ነበር።",
-        "subtitle_en": "The third, bereka, was the blessing. Nobody left before the third cup."
+        "text": "ታክሲው ወዲያ ወዲህ እየተንገዳገደ መንገዱን አቋረጠ፤ በብዙ መከራም ቆመ።",
+        "subtitle_en": "The taxi swerves across the road and barely manages to stop."
       }
     },
     {
       "id": "s08",
-      "beat": "A city where nobody knocks",
-      "reason": "The turn of the story: a cold, blue, lonely frame that answers the warm village shots and puts the diaspora viewer inside the film.",
-      "shot_size": "wide",
-      "characters": [
-        "grandchild"
-      ],
-      "image_prompt": "the grandchild sitting alone by a rainy window in a small apartment in a cold northern city at dusk, looking at her phone, blue evening light, city lights blurred through the rain, a closed door behind her",
-      "motion_prompt": "rain runs down the window, city lights blink, camera slowly pulls out",
-      "camera": "pull_out",
-      "seed": 1008,
-      "min_duration_s": 6.5,
+      "beat": "The apology",
+      "reason": "A quiet beat after the noise: the shocked passenger apologising resets the rhythm so the punchline can land in silence.",
+      "shot_size": "medium",
+      "characters": ["passenger"],
+      "image_prompt": "the passenger in the back seat of the stopped taxi, both hands raised in apology, eyes wide and guilty, dust settling outside the windows",
+      "motion_prompt": "he raises his hands apologetically and leans forward, camera static",
+      "camera": "static",
+      "seed": 2008,
+      "min_duration_s": 5.5,
       "narration": {
-        "text": "አሁን የምኖረው ሩቅ ነው፤ ማንም በር በማያንኳኳበት ከተማ።",
-        "subtitle_en": "Now I live far away, in a city where nobody knocks."
+        "text": "ተሳፋሪው ደንግጦ፣ «ይቅርታ! ላስደነግጥህ አላሰብኩም» አለ።",
+        "subtitle_en": "Shocked, the passenger says: \"Sorry! I didn't mean to scare you.\""
       }
     },
     {
       "id": "s09",
-      "beat": "She lights the fire herself",
-      "reason": "The decision: she repeats her grandmother's ritual from shot 1 to 3; the matching action ties the two halves of the film together.",
-      "shot_size": "medium",
-      "characters": [
-        "grandchild"
-      ],
-      "image_prompt": "the grandchild roasting coffee beans in a small pan on a gas stove in a narrow apartment kitchen early in the morning, fragrant smoke rising, warm light returning to the room, a black clay jebena on the counter",
-      "motion_prompt": "smoke rises from the pan, she gently shakes the pan, camera slowly pushes in",
+      "beat": "The trembling explanation",
+      "reason": "The set-up line of the punchline: the driver, still shaking, turns to face the passenger, so we are close to him when the truth comes out.",
+      "shot_size": "medium_close",
+      "characters": ["driver"],
+      "image_prompt": "the driver turned around in his seat to face the back, trembling, one hand on his chest, cap crooked, sweat on his forehead, an embarrassed weak smile",
+      "motion_prompt": "his hands tremble, he takes a slow breath, camera very slowly pushes in",
       "camera": "push_in",
-      "seed": 1009,
+      "seed": 2009,
       "min_duration_s": 6,
       "narration": {
-        "text": "አንድ ማለዳ ግን ቡናውን አጠብኩ፤ እሳቱንም አቀጣጠልኩ።",
-        "subtitle_en": "But one morning, I washed the beans, and I lit the fire."
+        "text": "ሾፌሩም እየተንቀጠቀጠ፣ «ችግር የለም… ዛሬ ታክሲ የምነዳበት የመጀመሪያ ቀኔ ነው» አለ።",
+        "subtitle_en": "Still shaking, the driver says: \"It's okay... today is my first day driving a taxi.\""
       }
     },
     {
       "id": "s10",
-      "beat": "Someone knocks",
-      "reason": "The payoff: the smell does in the city what it did in the village; a stranger at the door shows the ritual still works far from home.",
-      "shot_size": "medium",
-      "characters": [
-        "grandchild"
-      ],
-      "image_prompt": "an apartment door opened onto a building hallway, a smiling older neighbour standing in the doorway, the grandchild holding a black clay jebena and inviting him in, wisps of coffee smoke drifting into the hallway, warm light from inside",
-      "motion_prompt": "the door swings open, the neighbour smiles, smoke drifts into the hallway, camera pans gently left",
-      "camera": "pan_left",
-      "seed": 1010,
-      "min_duration_s": 6,
+      "beat": "The punchline: twenty years of hearses",
+      "reason": "The reveal as an image: a black hearse on a quiet road, the life he came from. A short silence before the line gives the audience time to get it.",
+      "shot_size": "wide",
+      "characters": ["driver"],
+      "image_prompt": "a calm memory: the driver sitting solemnly at the wheel of a long black hearse with white flowers on its roof, driving slowly along a quiet tree-lined road, soft muted light",
+      "motion_prompt": "the hearse rolls slowly forward, petals drift, camera slowly pulls out",
+      "camera": "pull_out",
+      "seed": 2010,
+      "min_duration_s": 6.5,
       "narration": {
-        "text": "መዓዛው ወደ ኮሪደሩ ወጣ። ከዚያም አንድ ሰው በሩን አንኳኳ።",
-        "subtitle_en": "The smell went out into the hallway. And then someone knocked."
-      }
-    },
-    {
-      "id": "s11",
-      "beat": "The third cup, for her",
-      "reason": "Closing image and motif: three cups, one set before an empty chair for the grandmother, so the blessing carries her into the present.",
-      "shot_size": "close",
-      "characters": [],
-      "image_prompt": "three small white handleless coffee cups on a small wooden tray on an apartment table, steam rising, one cup set apart in front of an empty wooden chair, soft morning light through a window, a few blades of green grass on the tray",
-      "motion_prompt": "steam rises slowly from the cups, light warms, camera static",
-      "camera": "static",
-      "seed": 1011,
-      "min_duration_s": 7,
-      "narration": {
-        "text": "አያቴ ሆይ፣ ሦስተኛውን ሲኒ ቀዳሁ።",
-        "subtitle_en": "Grandmother, I poured the third cup."
+        "text": "«ላለፉት ሃያ ዓመታት… የሬሳ መኪና ነበር የምነዳው።»",
+        "subtitle_en": "\"For the last twenty years... I drove a hearse.\"",
+        "lead_in_s": 1.2
       }
     }
   ],
   "end_card": {
     "lines": [
-      "ሦስተኛው ሲኒ  ·  The Third Cup",
+      "የመጀመሪያው ቀን  ·  First Day",
       "Made with AI",
       "Voice: Gemini TTS  ·  Pictures: FLUX  ·  Score: ACE-Step 1.5",
-      "The characters are fictional."
+      "A traditional joke, retold. The characters are fictional."
     ],
     "duration_s": 3.5,
-    "background_shot": "s11"
+    "background_shot": "s01"
   }
 }

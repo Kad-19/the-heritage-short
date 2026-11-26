@@ -20,7 +20,8 @@ import numpy as np
 from .common import STAGE_VERSIONS, Ctx, ProviderError, record_cache_hit, sha, timed_call, write_json
 from . import providers
 
-POSTPROC_VERSION = 1
+POSTPROC_VERSION = 2
+SEC_PER_CHAR = 0.13  # measured on the first 11 Amharic lines: 0.12-0.14 s per character after the cut
 
 
 def key_for(ctx: Ctx, shot: dict) -> str:
@@ -61,10 +62,16 @@ def speech_pauses(a: np.ndarray, rate: int, thresh: float = 0.015, merge: float 
     return [(merged[i][1], merged[i + 1][0] - merged[i][1]) for i in range(len(merged) - 1)]
 
 
-def strip_spoken_instruction(pcm: bytes, rate: int, *, min_start: float = 4.0, max_start: float = 11.0,
+def strip_spoken_instruction(pcm: bytes, rate: int, text: str = "", *, min_start: float = 4.0, max_start: float = 11.0,
                              min_gap: float = 0.9) -> tuple[bytes, dict]:
-    """If the audio starts with a spoken instruction, cut it at the longest pause in [min_start, max_start]."""
+    """If the audio starts with a spoken instruction, cut it at the longest pause in [min_start, max_start].
+
+    Guard: only cut when the clip is clearly longer than the line itself could be, so a model that
+    does NOT read the instruction never loses real speech at an internal pause."""
     a = np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768.0
+    expected = SEC_PER_CHAR * len(text.replace(" ", "")) if text else 0.0
+    if text and a.size / rate < expected + 3.0:
+        return pcm, {"cut": False, "reason": f"duration {a.size / rate:.1f}s fits the line (expected ~{expected:.1f}s)"}
     cands = [(s, g) for s, g in speech_pauses(a, rate) if min_start <= s <= max_start and g >= min_gap]
     if not cands:
         return pcm, {"cut": False}
@@ -115,7 +122,7 @@ def run(ctx: Ctx) -> dict[str, Path]:
             providers.write_wav(raw, pcm, rate)
         info = {"cut": False}
         if not ctx.offline:
-            pcm, info = strip_spoken_instruction(pcm, rate)
+            pcm, info = strip_spoken_instruction(pcm, rate, n["text"])
         pcm = providers.trim_silence(pcm, rate)
         providers.write_wav(path, pcm, rate)
         write_json(path.with_suffix(".json"), {"raw": raw.name, "model": model_used, "postproc_version": POSTPROC_VERSION,
