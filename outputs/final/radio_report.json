@@ -1,37 +1,37 @@
 {
-  "run_id": "20261126T201431-5c071f",
+  "run_id": "20261126T202621-65d4d8",
   "mode": "live",
   "radio": true,
   "total_s": 69.331,
   "within_60_90": true,
   "music": {
-    "model": "procedural",
-    "file": "outputs/music/score-procedural-9ebc0e95ec.wav"
+    "model": "ace-step-1.5",
+    "file": "outputs/music/candidates/acestep_cand1.wav"
   },
   "loudness": {
     "pass1_input": {
-      "input_i": "-19.88",
-      "input_tp": "-4.28",
-      "input_lra": "7.60",
-      "input_thresh": "-31.01",
-      "output_i": "-14.53",
+      "input_i": "-20.26",
+      "input_tp": "-4.21",
+      "input_lra": "5.30",
+      "input_thresh": "-30.71",
+      "output_i": "-14.61",
       "output_tp": "-1.00",
-      "output_lra": "5.30",
-      "output_thresh": "-25.46",
+      "output_lra": "4.40",
+      "output_thresh": "-24.97",
       "normalization_type": "dynamic",
-      "target_offset": "0.53"
+      "target_offset": "0.61"
     },
     "pass2": {
-      "input_i": "-19.88",
-      "input_tp": "-4.28",
-      "input_lra": "7.60",
-      "input_thresh": "-31.01",
-      "output_i": "-14.14",
+      "input_i": "-20.26",
+      "input_tp": "-4.21",
+      "input_lra": "5.30",
+      "input_thresh": "-30.70",
+      "output_i": "-14.17",
       "output_tp": "-1.00",
-      "output_lra": "5.00",
-      "output_thresh": "-25.08",
+      "output_lra": "4.50",
+      "output_thresh": "-24.50",
       "normalization_type": "dynamic",
-      "target_offset": "0.14"
+      "target_offset": "0.17"
     },
     "music_gain_db": -9,
     "duck": "threshold=0.02:ratio=6:attack=300:release=1500:makeup=1"
@@ -131,5 +131,5 @@
       "keyframe": null
     }
   ],
-  "assembly_latency_s": 21.38
+  "assembly_latency_s": 11.81
 }

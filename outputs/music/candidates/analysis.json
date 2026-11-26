@@ -1,0 +1,20 @@
+{
+  "cand1": {
+    "voice_band_energy": 0.183,
+    "centroid_hz": 290,
+    "loudness_range_db": 16.7,
+    "silent_frac": 0.033
+  },
+  "cand2": {
+    "voice_band_energy": 0.224,
+    "centroid_hz": 257,
+    "loudness_range_db": 22.4,
+    "silent_frac": 0.031
+  },
+  "cand3": {
+    "voice_band_energy": 0.182,
+    "centroid_hz": 244,
+    "loudness_range_db": 23.1,
+    "silent_frac": 0.079
+  }
+}

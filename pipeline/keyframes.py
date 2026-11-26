@@ -40,6 +40,21 @@ def _generate(ctx: Ctx, *, stage: str, shot_id: str, prompt: str, seed: int, ref
     raise ProviderError(f"{stage} {shot_id}: every image model failed")
 
 
+REF_MODE = "portrait_crop"  # E5: the full sheet made FLUX.2 copy the sheet layout; the portrait half does not
+
+
+def _ref_portrait(path: Path) -> bytes:
+    """Right half of the reference sheet = the head-and-shoulders portrait. Identity without the sheet layout."""
+    from PIL import Image
+
+    im = Image.open(path).convert("RGB")
+    im = im.crop((im.width // 2, 0, im.width, im.height))
+    im.thumbnail((512, 512))
+    buf = io.BytesIO()
+    im.save(buf, "PNG")
+    return buf.getvalue()
+
+
 def _to_png(data: bytes, max_side: int | None = None) -> bytes:
     from PIL import Image
 
@@ -74,16 +89,18 @@ def reference_sheets(ctx: Ctx) -> dict[str, Path]:
 def shot_prompt(sb: dict, shot: dict) -> str:
     chars = {c["id"]: c for c in sb["characters"]}
     who = " ".join(
-        f"The {cid} (reference image {i + 1}) is {chars[cid]['description']}." for i, cid in enumerate(shot["characters"])
+        f"The {cid} (same face and clothes as reference image {i + 1}) is {chars[cid]['description']}."
+        for i, cid in enumerate(shot["characters"])
     )
-    return f"{shot['image_prompt']}. {who} {sb['style_block']}".replace("..", ".").strip()
+    scene = " One single scene filling the whole frame, not a character sheet." if shot["characters"] else ""
+    return f"{shot['image_prompt']}. {who}{scene} {sb['style_block']}".replace("..", ".").strip()
 
 
 def key_for(ctx: Ctx, shot: dict, refs: dict[str, Path]) -> str:
     sb = ctx.storyboard
     ref_hashes = [file_sha(refs[c]) for c in shot["characters"] if c in refs]
     return sha("keyframe", STAGE_VERSIONS["keyframes"], shot_prompt(sb, shot), shot["seed"], sb["models"]["image"],
-               ref_hashes, ctx.mode)
+               ref_hashes, REF_MODE, ctx.mode)
 
 
 def run(ctx: Ctx) -> dict[str, Path]:
@@ -105,7 +122,7 @@ def run(ctx: Ctx) -> dict[str, Path]:
                 out[shot["id"]] = prev[-1]
                 continue
         prompt = shot_prompt(sb, shot)
-        ref_bytes = [_to_png(refs[c].read_bytes(), 512) for c in shot["characters"] if c in refs]
+        ref_bytes = [_ref_portrait(refs[c]) for c in shot["characters"] if c in refs]
         try:
             data, model = _generate(ctx, stage="keyframes", shot_id=shot["id"], prompt=prompt, seed=shot["seed"],
                                     refs=ref_bytes, key=key)

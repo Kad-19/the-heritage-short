@@ -1,0 +1,8 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "prompt": "a calm memory: the driver sitting solemnly at the wheel of a long black hearse with white flowers on its roof, driving slowly along a quiet tree-lined road, soft muted light. The driver (reference image 1) is a thin, very serious Ethiopian man in his late fifties, grey moustache, deep-set solemn eyes, wearing a dark flat cap and a brown wool cardigan over a black shirt, sitting stiff and upright. warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "seed": 2010,
+  "refs": [
+    "driver"
+  ]
+}

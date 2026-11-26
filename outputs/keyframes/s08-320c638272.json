@@ -1,0 +1,8 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "prompt": "the passenger sitting in the back seat of the parked taxi, leaning forward with an apologetic, embarrassed smile, one hand on his chest, sunny street visible through the windows. The passenger (same face and clothes as reference image 1) is a cheerful Ethiopian man in his early thirties, short black hair, neat short beard, bright friendly eyes, wearing a green jacket over a white shirt. One single scene filling the whole frame, not a character sheet. warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "seed": 2008,
+  "refs": [
+    "passenger"
+  ]
+}

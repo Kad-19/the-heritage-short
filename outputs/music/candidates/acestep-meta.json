@@ -1,0 +1,35 @@
+{
+  "attempts": [
+    {
+      "cmd": "nvidia-smi --query-gpu=name,memory.total --format=csv",
+      "rc": 0,
+      "s": 0.0,
+      "tail": "name, memory.total [MiB]\nTesla T4, 15360 MiB\nTesla T4, 15360 MiB\n"
+    },
+    {
+      "cmd": "pip install -q uv && git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 /kaggle/ace15",
+      "rc": 0,
+      "s": 10.3,
+      "tail": "Cloning into '/kaggle/ace15'...\n"
+    },
+    {
+      "cmd": "cd /kaggle/ace15 && uv sync 2>&1 | tail -20",
+      "rc": 0,
+      "s": 244.4,
+      "tail": " + torchmetrics==1.8.2\n + torchvision==0.25.0+cu128\n + tqdm==4.67.1\n + transformers==4.57.6\n + triton==3.6.0\n + typer==0.21.1\n + typer-slim==0.21.2\n + typing-extensions==4.15.0\n + typing-inspection==0.4.2\n + tzdata==2025.3\n + urllib3==2.6.3\n + uvicorn==0.40.0\n + uvloop==0.22.1\n + vector-quantize-pytorch==1.27.20\n + watchfiles==1.1.1\n + websockets==16.0\n + werkzeug==3.1.5\n + xxhash==3.6.0\n + yarl==1.22.0\n + zipp==3.23.0\n"
+    },
+    {
+      "cmd": "cd /kaggle/ace15 && uv run python gen_heritage.py \"instrumental, playful Ethio-jazz groove, vibraphone melody, walking upright bass, brushed drums, washint flut",
+      "rc": 0,
+      "s": 112.3,
+      "tail": "step.core.generation.handler.vae_decode_chunks:_tiled_decode_inner:39 - [tiled_decode] Reduced overlap from 64 to 32 for chunk_size=128\n2026-11-26 17:16:45.431 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=6.08GB, max=7.29GB\n2026-11-26 17:16:45.810 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...\n2026-11-26 17:16:45.810 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 3 audio tensors.\n2026-11-26 17:16:46.059 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB\n2026-11-26 17:16:46.119 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913\n2026-11-26 17:16:47.541 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /kaggle/working/16627dab-2cdf-029d-2eb5-bd4992a0d479.wav (wav, 48000Hz)\n2026-11-26 17:16:47.560 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 1 BEFORE: Peak=1.0000, Target=-1.0dB\n2026-11-26 17:16:47.614 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 1 AFTER: Peak=0.8913\n2026-11-26 17:16:47.666 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /kaggle/working/53b94311-9922-0de8-e05d-59b1f422d256.wav (wav, 48000Hz)\n2026-11-26 17:16:47.681 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 2 BEFORE: Peak=1.0000, Target=-1.0dB\n2026-11-26 17:16:47.736 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 2 AFTER: Peak=0.8913\n2026-11-26 17:16:47.783 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /kaggle/working/8a948d72-2d27-4796-3e8f-8a98caff73bd.wav (wav, 48000Hz)\n{\"dit_load_s\": 66.1, \"lm_load_s\": 0.0, \"gen_s\": 21.5, \"success\": true, \"error\": null, \"audios\": [{\"path\": \"/kaggle/working/16627dab-2cdf-029d-2eb5-bd4992a0d479.wav\", \"key\": \"16627dab-2cdf-029d-2eb5-bd4992a0d479\", \"seed\": 5151}, {\"path\": \"/kaggle/working/53b94311-9922-0de8-e05d-59b1f422d256.wav\", \"key\": \"53b94311-9922-0de8-e05d-59b1f422d256\", \"seed\": 5152}, {\"path\": \"/kaggle/working/8a948d72-2d27-4796-3e8f-8a98caff73bd.wav\", \"key\": \"8a948d72-2d27-4796-3e8f-8a98caff73bd\", \"seed\": 5153}]}\n"
+    }
+  ],
+  "ok": true,
+  "total_seconds": 367.0,
+  "files": [
+    "acestep_cand1.wav",
+    "acestep_cand2.wav",
+    "acestep_cand3.wav"
+  ]
+}

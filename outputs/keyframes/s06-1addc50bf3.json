@@ -1,0 +1,8 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "prompt": "extreme comic close-up of the driver screaming in sheer terror, eyes wide, mouth open, flat cap jumping off his head, hands thrown up from the steering wheel. The driver (reference image 1) is a thin, very serious Ethiopian man in his late fifties, grey moustache, deep-set solemn eyes, wearing a dark flat cap and a brown wool cardigan over a black shirt, sitting stiff and upright. warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "seed": 2006,
+  "refs": [
+    "driver"
+  ]
+}

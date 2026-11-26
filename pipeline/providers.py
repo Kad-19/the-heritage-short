@@ -139,7 +139,8 @@ def cf_image(model: str, prompt: str, *, seed: int, steps: int, size: int, refs:
             fields[f"input_image_{i}"] = (f"ref{i}.png", ref, "image/png")
         r = _post(url, "cloudflare", headers=headers, files=fields)
     else:
-        body = {"prompt": prompt[:2048], "seed": seed, "steps": min(steps, 8)}
+        # FLUX.1 schnell on Workers AI rejects a "seed" field (FAILURES.md F12), so it is not reproducible by seed.
+        body = {"prompt": prompt[:2048], "steps": min(steps, 8)}
         r = _post(url, "cloudflare", headers={**headers, "Content-Type": "application/json"}, data=json.dumps(body))
     if r.headers.get("Content-Type", "").startswith("image/"):
         return r.content
@@ -154,7 +155,7 @@ def cf_image(model: str, prompt: str, *, seed: int, steps: int, size: int, refs:
 
 def placeholder_tts(text: str, rate: int = 24000) -> tuple[bytes, int]:
     """A soft murmur whose length follows the text, so timing logic is exercised with no keys."""
-    dur = max(1.5, len(text) / 11.0)
+    dur = max(1.5, len(text.replace(" ", "")) * 0.13)  # measured Amharic TTS rate
     t = np.arange(int(dur * rate)) / rate
     syll = 0.5 + 0.5 * np.sin(2 * np.pi * 4.0 * t) ** 2
     env = np.minimum(1, np.minimum(t / 0.1, (dur - t) / 0.2))

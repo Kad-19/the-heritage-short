@@ -1,0 +1,136 @@
+{
+  "run_id": "20261126T202543-16b290",
+  "mode": "live",
+  "radio": false,
+  "total_s": 69.331,
+  "within_60_90": true,
+  "music": {
+    "model": "ace-step-1.5",
+    "file": "outputs/music/candidates/acestep_cand1.wav"
+  },
+  "loudness": {
+    "pass1_input": {
+      "input_i": "-20.26",
+      "input_tp": "-4.21",
+      "input_lra": "5.30",
+      "input_thresh": "-30.71",
+      "output_i": "-14.61",
+      "output_tp": "-1.00",
+      "output_lra": "4.40",
+      "output_thresh": "-24.97",
+      "normalization_type": "dynamic",
+      "target_offset": "0.61"
+    },
+    "pass2": {
+      "input_i": "-20.26",
+      "input_tp": "-4.21",
+      "input_lra": "5.30",
+      "input_thresh": "-30.71",
+      "output_i": "-14.17",
+      "output_tp": "-1.00",
+      "output_lra": "4.50",
+      "output_thresh": "-24.51",
+      "normalization_type": "dynamic",
+      "target_offset": "0.17"
+    },
+    "music_gain_db": -9,
+    "duck": "threshold=0.02:ratio=6:attack=300:release=1500:makeup=1"
+  },
+  "outputs": {
+    "16x9": "outputs/final/first-day_16x9.mp4",
+    "9x16": "outputs/final/first-day_9x16.mp4"
+  },
+  "timeline": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "dur": 6.581,
+      "lead": 0.5,
+      "narr_dur": 5.181,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s01-79c1cdbb39.png"
+    },
+    {
+      "id": "s02",
+      "start": 6.581,
+      "dur": 7.775,
+      "lead": 0.5,
+      "narr_dur": 6.375,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s02-7b42231026.png"
+    },
+    {
+      "id": "s03",
+      "start": 14.356,
+      "dur": 6,
+      "lead": 0.5,
+      "narr_dur": 4.334,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s03-44ccc4d434.png"
+    },
+    {
+      "id": "s04",
+      "start": 20.356,
+      "dur": 5,
+      "lead": 0.5,
+      "narr_dur": 2.856,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s04-69909b0285.png"
+    },
+    {
+      "id": "s05",
+      "start": 25.356,
+      "dur": 5.869,
+      "lead": 0.5,
+      "narr_dur": 4.469,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s05-abfed91041.png"
+    },
+    {
+      "id": "s06",
+      "start": 31.225,
+      "dur": 4,
+      "lead": 0.5,
+      "narr_dur": 1.696,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s06-d0cfe6d45d.png"
+    },
+    {
+      "id": "s07",
+      "start": 35.225,
+      "dur": 7.312,
+      "lead": 0.5,
+      "narr_dur": 5.912,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s07-e798509922.png"
+    },
+    {
+      "id": "s08",
+      "start": 42.537,
+      "dur": 6.508,
+      "lead": 0.5,
+      "narr_dur": 5.108,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s08-320c638272.png"
+    },
+    {
+      "id": "s09",
+      "start": 49.045,
+      "dur": 8.104,
+      "lead": 0.5,
+      "narr_dur": 6.704,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s09-ba35572692.png"
+    },
+    {
+      "id": "s10",
+      "start": 57.149,
+      "dur": 8.682,
+      "lead": 1.2,
+      "narr_dur": 6.582,
+      "source": "ken_burns",
+      "keyframe": "outputs/keyframes/s10-51acaaf178.png"
+    }
+  ],
+  "assembly_latency_s": 17.19
+}

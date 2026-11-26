@@ -22,18 +22,36 @@
     }
   ],
   "models": {
-    "text": {"models": ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite"]},
+    "text": {
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
+        "gemini-3.1-flash-lite"
+      ]
+    },
     "tts": {
-      "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"],
+      "models": [
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-2.5-flash-preview-tts"
+      ],
       "voice": "Puck",
       "style": "Tell this Amharic line like a warm, playful storyteller sharing a funny story with friends over coffee"
     },
     "image": {
-      "models": ["@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"],
+      "models": [
+        "@cf/black-forest-labs/flux-2-klein-4b",
+        "@cf/black-forest-labs/flux-1-schnell"
+      ],
       "steps": 4,
       "size": 1024
     },
-    "video": {"model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers", "resolution": "480p", "frames": 81, "steps": 30}
+    "video": {
+      "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+      "resolution": "480p",
+      "frames": 81,
+      "steps": 30
+    }
   },
   "music": {
     "provider": "auto",
@@ -41,14 +59,29 @@
     "bpm": 96,
     "key": "A minor",
     "seed": 5151,
-    "chosen_candidate": null,
+    "chosen_candidate": "acestep_cand1.wav",
     "music_gain_db": -9,
     "cues": [
-      {"at_shot": "s01", "intent": "a light, bouncy groove: a normal sunny morning in Addis"},
-      {"at_shot": "s04", "intent": "a little lift as the passenger spots his friend"},
-      {"at_shot": "s06", "intent": "the scream: music thins right down so the panic lands"},
-      {"at_shot": "s08", "intent": "awkward, gentle return of the groove"},
-      {"at_shot": "s10", "intent": "near silence for the punchline, then the groove comes back under the end card"}
+      {
+        "at_shot": "s01",
+        "intent": "a light, bouncy groove: a normal sunny morning in Addis"
+      },
+      {
+        "at_shot": "s04",
+        "intent": "a little lift as the passenger spots his friend"
+      },
+      {
+        "at_shot": "s06",
+        "intent": "the scream: music thins right down so the panic lands"
+      },
+      {
+        "at_shot": "s08",
+        "intent": "awkward, gentle return of the groove"
+      },
+      {
+        "at_shot": "s10",
+        "intent": "near silence for the punchline, then the groove comes back under the end card"
+      }
     ]
   },
   "shots": [
@@ -73,7 +106,9 @@
       "beat": "Meet the passenger",
       "reason": "Medium shot of the passenger relaxed in the back seat: the audience needs to like him and see that he means no harm.",
       "shot_size": "medium",
-      "characters": ["passenger"],
+      "characters": [
+        "passenger"
+      ],
       "image_prompt": "inside an old blue-and-white Lada taxi, the passenger sitting relaxed in the back seat, looking out of the side window at the sunny city, worn seat covers, a small rosary hanging from the mirror",
       "motion_prompt": "the city passes outside the window, he smiles slightly, camera static",
       "camera": "static",
@@ -89,7 +124,9 @@
       "beat": "The strangely solemn driver",
       "reason": "Plants the clue for the punchline: the driver is too quiet, too slow and too solemn for an Addis taxi driver, and the viewer should notice it without knowing why.",
       "shot_size": "medium_close",
-      "characters": ["driver"],
+      "characters": [
+        "driver"
+      ],
       "image_prompt": "the driver gripping the steering wheel of the Lada with both hands, sitting stiff and upright, solemn expression, eyes fixed on the road, a small bunch of white flowers on the dashboard",
       "motion_prompt": "he keeps perfectly still, only his eyes move, camera slowly pushes in",
       "camera": "push_in",
@@ -121,8 +158,8 @@
       "beat": "The tap on the shoulder",
       "reason": "Insert on the hand touching the shoulder: the whole joke turns on this tiny gesture, so it gets its own close shot just before the explosion.",
       "shot_size": "insert",
-      "characters": ["passenger", "driver"],
-      "image_prompt": "close-up from behind the driver's seat: the passenger's hand gently tapping the driver's shoulder on his brown cardigan, the driver's flat cap and the windscreen beyond",
+      "characters": [],
+      "image_prompt": "close-up insert seen over the driver's shoulder from the back seat: a man's hand in a green jacket sleeve resting on the shoulder of a brown wool cardigan, the back of an older man's head with a dark flat cap, the taxi windscreen and a sunny Addis street beyond, focus on the hand",
       "motion_prompt": "the hand taps the shoulder twice, camera static",
       "camera": "static",
       "seed": 2005,
@@ -130,14 +167,17 @@
       "narration": {
         "text": "ሾፌሩን ትከሻው ላይ መታ አድርጎ፣ «እባክህ እዚህ አቁምልኝ» አለው።",
         "subtitle_en": "He taps the driver on the shoulder: \"Please, stop here.\""
-      }
+      },
+      "notes": "attempt 3. v2 swapped clothes between the two references; v3 (driver reference only) drew the driver facing camera with no hand. Now no reference, the hand is the subject. Rule: 3 attempts per shot, then accept."
     },
     {
       "id": "s06",
       "beat": "The scream",
       "reason": "Close-up for the comic shock: the driver's face in pure terror is the biggest laugh before the punchline and must fill the frame.",
       "shot_size": "close",
-      "characters": ["driver"],
+      "characters": [
+        "driver"
+      ],
       "image_prompt": "extreme comic close-up of the driver screaming in sheer terror, eyes wide, mouth open, flat cap jumping off his head, hands thrown up from the steering wheel",
       "motion_prompt": "he screams and jolts backward, the cap flies up, camera shakes slightly",
       "camera": "push_in",
@@ -169,24 +209,29 @@
       "beat": "The apology",
       "reason": "A quiet beat after the noise: the shocked passenger apologising resets the rhythm so the punchline can land in silence.",
       "shot_size": "medium",
-      "characters": ["passenger"],
-      "image_prompt": "the passenger in the back seat of the stopped taxi, both hands raised in apology, eyes wide and guilty, dust settling outside the windows",
-      "motion_prompt": "he raises his hands apologetically and leans forward, camera static",
+      "characters": [
+        "passenger"
+      ],
+      "image_prompt": "the passenger sitting in the back seat of the parked taxi, leaning forward with an apologetic, embarrassed smile, one hand on his chest, sunny street visible through the windows",
+      "motion_prompt": "he leans forward apologetically, camera static",
       "camera": "static",
       "seed": 2008,
       "min_duration_s": 5.5,
       "narration": {
         "text": "ተሳፋሪው ደንግጦ፣ «ይቅርታ! ላስደነግጥህ አላሰብኩም» አለ።",
         "subtitle_en": "Shocked, the passenger says: \"Sorry! I didn't mean to scare you.\""
-      }
+      },
+      "notes": "v1 prompt ('both hands raised... eyes wide and guilty, dust settling') was flagged by the Cloudflare safety filter; rephrased (FAILURES.md F11)."
     },
     {
       "id": "s09",
       "beat": "The trembling explanation",
       "reason": "The set-up line of the punchline: the driver, still shaking, turns to face the passenger, so we are close to him when the truth comes out.",
       "shot_size": "medium_close",
-      "characters": ["driver"],
-      "image_prompt": "the driver turned around in his seat to face the back, trembling, one hand on his chest, cap crooked, sweat on his forehead, an embarrassed weak smile",
+      "characters": [
+        "driver"
+      ],
+      "image_prompt": "inside the parked Lada taxi, the driver turned around in the driver's seat to face the back, trembling, one hand on his chest, cap crooked, sweat on his forehead, an embarrassed weak smile, steering wheel and car interior clearly visible",
       "motion_prompt": "his hands tremble, he takes a slow breath, camera very slowly pushes in",
       "camera": "push_in",
       "seed": 2009,
@@ -194,15 +239,16 @@
       "narration": {
         "text": "ሾፌሩም እየተንቀጠቀጠ፣ «ችግር የለም… ዛሬ ታክሲ የምነዳበት የመጀመሪያ ቀኔ ነው» አለ።",
         "subtitle_en": "Still shaking, the driver says: \"It's okay... today is my first day driving a taxi.\""
-      }
+      },
+      "notes": "v2 lost the car (plain background); prompt now insists on the interior."
     },
     {
       "id": "s10",
       "beat": "The punchline: twenty years of hearses",
       "reason": "The reveal as an image: a black hearse on a quiet road, the life he came from. A short silence before the line gives the audience time to get it.",
       "shot_size": "wide",
-      "characters": ["driver"],
-      "image_prompt": "a calm memory: the driver sitting solemnly at the wheel of a long black hearse with white flowers on its roof, driving slowly along a quiet tree-lined road, soft muted light",
+      "characters": [],
+      "image_prompt": "a long shiny black hearse car, a 1980s funeral limousine with a glass rear compartment and white flower wreaths on the roof, driving slowly down a quiet tree-lined road in Addis Ababa, a solemn grey-moustached man in a dark flat cap and brown cardigan at the wheel seen through the windscreen, soft muted light",
       "motion_prompt": "the hearse rolls slowly forward, petals drift, camera slowly pulls out",
       "camera": "pull_out",
       "seed": 2010,
@@ -211,7 +257,8 @@
         "text": "«ላለፉት ሃያ ዓመታት… የሬሳ መኪና ነበር የምነዳው።»",
         "subtitle_en": "\"For the last twenty years... I drove a hearse.\"",
         "lead_in_s": 1.2
-      }
+      },
+      "notes": "v2 drew a wooden cart; 'hearse' alone is ambiguous to the model, so the car is described. No character reference here, so the reference portrait cannot pull the frame into a portrait."
     }
   ],
   "end_card": {

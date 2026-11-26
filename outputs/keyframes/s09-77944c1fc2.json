@@ -1,0 +1,8 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "prompt": "the driver turned around in his seat to face the back, trembling, one hand on his chest, cap crooked, sweat on his forehead, an embarrassed weak smile. The driver (same face and clothes as reference image 1) is a thin, very serious Ethiopian man in his late fifties, grey moustache, deep-set solemn eyes, wearing a dark flat cap and a brown wool cardigan over a black shirt, sitting stiff and upright. One single scene filling the whole frame, not a character sheet. warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "seed": 2009,
+  "refs": [
+    "driver"
+  ]
+}

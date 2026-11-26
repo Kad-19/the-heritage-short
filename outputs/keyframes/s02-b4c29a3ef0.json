@@ -1,0 +1,8 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "prompt": "inside an old blue-and-white Lada taxi, the passenger sitting relaxed in the back seat, looking out of the side window at the sunny city, worn seat covers, a small rosary hanging from the mirror. The passenger (reference image 1) is a cheerful Ethiopian man in his early thirties, short black hair, neat short beard, bright friendly eyes, wearing a green jacket over a white shirt. warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "seed": 2002,
+  "refs": [
+    "passenger"
+  ]
+}

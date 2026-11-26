@@ -4,3 +4,24 @@ Kernel version 3 successfully pushed.  Please check progress at https://www.kagg
 [2.6 min] kidusasebe/heritage-short-acestep has status "KernelWorkerStatus.RUNNING"
 [3.7 min] kidusasebe/heritage-short-acestep has status "KernelWorkerStatus.RUNNING"
 [4.5 min] kidusasebe/heritage-short-acestep has status "KernelWorkerStatus.RUNNING"
+[5.4 min] kidusasebe/heritage-short-acestep has status "KernelWorkerStatus.RUNNING"
+[6.2 min] kidusasebe/heritage-short-acestep has status "KernelWorkerStatus.RUNNING"
+[7.0 min] kidusasebe/heritage-short-acestep has status "KernelWorkerStatus.COMPLETE"
+g gen_meta.json to C:\Users\HP\tenx\heritage-short\outputs\kaggle\work\acestep\_out
+
+Output file downloaded to C:\Users\HP\tenx\heritage-short\outputs\kaggle\work\acestep\_out\gen_meta.json
+Downloading meta.json to C:\Users\HP\tenx\heritage-short\outputs\kaggle\work\acestep\_out
+
+Output file downloaded to C:\Users\HP\tenx\heritage-short\outputs\kaggle\work\acestep\_out\meta.json
+Kernel log downloaded to C:\Users\HP\tenx\heritage-short\outputs\kaggle\work\acestep\_out\heritage-short-acestep.log 
+ /s]
+100%|##########| 14.6M/14.6M [00:03<00:00, 6.32MB/s]
+100%|##########| 14.6M/14.6M [00:03<00:00, 4.19MB/s]
+
+  0%|          | 0.00/592 [00:00<?, ?B/s]
+100%|##########| 592/592 [00:00<00:00, 83.1kB/s]
+
+  0%|          | 0.00/3.83k [00:00<?, ?B/s]
+100%|##########| 3.83k/3.83k [00:00<00:00, 1.31MB/s]
+
+downloaded: ['acestep_cand1.wav', 'acestep_cand2.wav', 'acestep_cand3.wav', 'acestep-meta.json']

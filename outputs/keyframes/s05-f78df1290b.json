@@ -1,0 +1,8 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "prompt": "view from the back seat of a Lada taxi: a hand in a green jacket sleeve reaches forward and taps the driver on the shoulder of his brown cardigan, the driver seen from behind and slightly from the side, windscreen and sunny street beyond. The driver (same face and clothes as reference image 1) is a thin, very serious Ethiopian man in his late fifties, grey moustache, deep-set solemn eyes, wearing a dark flat cap and a brown wool cardigan over a black shirt, sitting stiff and upright. One single scene filling the whole frame, not a character sheet. warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "seed": 2005,
+  "refs": [
+    "driver"
+  ]
+}

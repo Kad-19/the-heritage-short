@@ -1,0 +1,9 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "prompt": "close-up from behind the driver's seat: the passenger's hand gently tapping the driver's shoulder on his brown cardigan, the driver's flat cap and the windscreen beyond. The passenger (same face and clothes as reference image 1) is a cheerful Ethiopian man in his early thirties, short black hair, neat short beard, bright friendly eyes, wearing a green jacket over a white shirt. The driver (same face and clothes as reference image 2) is a thin, very serious Ethiopian man in his late fifties, grey moustache, deep-set solemn eyes, wearing a dark flat cap and a brown wool cardigan over a black shirt, sitting stiff and upright. One single scene filling the whole frame, not a character sheet. warm hand-painted gouache illustration with gentle caricature, expressive faces, bold warm colours, visible brush texture, soft film grain, sunny Addis Ababa morning light, subject centred in frame, no text, no letters, no watermark",
+  "seed": 2005,
+  "refs": [
+    "passenger",
+    "driver"
+  ]
+}

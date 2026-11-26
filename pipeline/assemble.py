@@ -297,6 +297,10 @@ def write_srt(ctx: Ctx, tl: list[dict], path: Path) -> None:
 
 # ---------------------------------------------------------------- stage entry
 
+def slug(ctx: Ctx) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", ctx.storyboard["title"].lower()).strip("-") or "film"
+
+
 def run(ctx: Ctx, *, narr: dict[str, Path], keyframes: dict[str, Path] | None, clips: dict[str, Path | None] | None,
         music_path: Path, music_model: str, tl: list[dict], total: float, radio: bool = False,
         aspects: tuple[str, ...] = ("16x9", "9x16")) -> dict:
@@ -320,7 +324,7 @@ def run(ctx: Ctx, *, narr: dict[str, Path], keyframes: dict[str, Path] | None, c
         segs.append(render_end_card(ctx, aspect, bg))
         silent = ctx.out / "tmp" / f"video_{aspect}.mp4"
         concat(segs, silent)
-        name = "radio_cut.mp4" if radio else f"the-third-cup_{aspect}.mp4"
+        name = "radio_cut.mp4" if radio else f"{slug(ctx)}_{aspect}.mp4"
         dst = final / name
         tmp = dst.with_suffix(".tmp.mp4")
         ffmpeg(["-i", str(silent), "-i", str(mixed), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
@@ -328,7 +332,7 @@ def run(ctx: Ctx, *, narr: dict[str, Path], keyframes: dict[str, Path] | None, c
         tmp.replace(dst)
         outputs[aspect] = rel(ctx, dst)
         ctx.log(f"  assemble: {dst.name} ({total:.1f}s)")
-    write_srt(ctx, tl, final / ("radio_cut.srt" if radio else "the-third-cup.srt"))
+    write_srt(ctx, tl, final / ("radio_cut.srt" if radio else f"{slug(ctx)}.srt"))
     report = {
         "run_id": ctx.run_id, "mode": ctx.mode, "radio": radio, "total_s": total,
         "within_60_90": 60 <= total <= 90, "music": {"model": music_model, "file": rel(ctx, music_path)},
