@@ -2,19 +2,33 @@
 
 ## The shape in one picture
 
+```mermaid
+flowchart TD
+    SB["storyboard.json<br/>(the only creative input)"] --> V{"validate<br/>JSON Schema + semantic checks"}
+    V -- invalid --> X["stop, list problems, exit 2"]
+    V -- valid --> S1["1. script check<br/>Gemini Flash-Lite back-translates each Amharic line"]
+    S1 --> S2["2. narration<br/>Gemini TTS, one wav per shot<br/>raw cache, then cut spoken instruction"]
+    S2 --> TL["timeline<br/>shot length = max(min duration, voice + padding)"]
+    V -- valid --> S3["3. keyframes<br/>reference portraits, then FLUX.2 klein per shot<br/>fallback FLUX.1 schnell"]
+    S3 --> S4["4. moving shots<br/>Wan 2.2 clip if present, else Ken Burns"]
+    TL --> S5["5. music<br/>chosen ACE-Step candidate (Kaggle T4)<br/>fallback procedural score"]
+    TL --> S6
+    S4 --> S6["6. assembly (FFmpeg + Pillow)<br/>segments with subtitles, end card<br/>duck music under voice, loudnorm -14 LUFS"]
+    S5 --> S6
+    S6 --> OUT["outputs/final/<br/>9:16 and 16:9 MP4, SRT, report.json"]
+
+    C[("content-addressed cache<br/>outputs/stage/shot-hash")] -.-> S1 & S2 & S3 & S4 & S5
+    LOG[("runs.jsonl<br/>every call, cache hit, retry, fallback")] -.- S1 & S2 & S3 & S5 & S6
 ```
-storyboard.json ──validate (schema/storyboard.schema.json + semantic checks)──┐
-                                                                             ▼
-  [1] script     back-translate each Amharic line, compare with subtitle      outputs/script/<shot>-<key>.json
-  [2] narration  Gemini TTS per shot → raw cache → strip spoken instruction    outputs/narration/raw/, outputs/narration/
-        │  narration lengths set the timeline (shot = max(min_duration, lead-in + voice + tail))
-  [3] keyframes  character reference sheets → one keyframe per shot (FLUX)     outputs/reference/, outputs/keyframes/
-  [4] shots      Wan 2.2 clip if one exists for this keyframe, else Ken Burns  outputs/shots/ (+ jobs.json queue)
-  [5] music      chosen ACE-Step candidate, else procedural tizita score       outputs/music/
-  [6] assemble   per-shot segments with burned subtitles → concat → end card
-                 narration track + score → sidechain duck → 2-pass loudnorm   outputs/final/*.mp4, *.srt, report.json
-every model call, cache hit, retry and fallback → one line in runs.jsonl
-```
+
+| stage | writes to |
+|---|---|
+| 1 script | `outputs/script/<shot>-<key>.json`, `script.md` |
+| 2 narration | `outputs/narration/raw/` (model output), `outputs/narration/` (cleaned) |
+| 3 keyframes | `outputs/reference/`, `outputs/keyframes/` |
+| 4 shots | `outputs/shots/` (+ `jobs.json` queue for Wan 2.2) |
+| 5 music | `outputs/music/` |
+| 6 assembly | `outputs/final/*.mp4`, `*.srt`, `report.json` |
 
 One command runs all of it: `python -m pipeline run` (or `make film`). `--radio` stops after narration and music and renders on black.
 
